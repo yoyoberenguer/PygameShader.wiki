@@ -32,10 +32,12 @@ the screen display resolution e,g 200x200 texture size.
 ```python
 
 rgb_to_bgr(object surface_) -> void
+    """
 
     :param surface_    : Pygame surface or display surface compatible (image 24-32 bit with or 
                          without per-pixel transparency / alpha channel)
     :return             : void
+    """
 ```
 
 This shader change a given pygame surface with RGB (red green, blue)
@@ -73,9 +75,12 @@ e.g:
 
 rgb_to_brg(object surface_) -> void
 
+    """
+
     :param surface_: Pygame surface or display surface compatible (image 24-32 bit with or without 
                      per-pixel transparency / alpha channel)
     :return: void 
+    """
 ```
 
 This shader change a given pygame surface with `RGB` (red green, blue)
@@ -111,11 +116,15 @@ e.g:
 ***
 
 ```python
+
 greyscale(object surface_) -> void
+
+    """
 
     :param surface_  : Pygame surface or display surface compatible (image 24-32 bit with 
                        or without per-pixel transparency / alpha channel)
     :return          : void
+    """
 ```
 
 This shader convert your game display or surface into a grayscale 
