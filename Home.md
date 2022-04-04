@@ -194,23 +194,31 @@ e.g:
 
 ```python
 
-median(surface_, kernel_size_=2, reduce_factor_=1): -> void
+median(surface_,
+       kernel_size_=2,
+       fast_=True,
+       reduce_factor_=1) -> void
 
     """
 
-    :param surface_      : pygame.surface; Surface compatible 24-32 bit 
+    SHADER MEDIAN FILTER COMPATIBLE 24-32 bit IMAGE
+    
+    * The changes are automatically applied inplace to the surface you do not need to create a 
+      new surface.  
 
-    :param kernel_size_  : integer; size of the kernel 
-    Kernel size or neighbourhood pixels to be included default is 2.
-    Increase the effect with kernel size > 2 (effect overall speed is degrading quickly with
-    large kernel size e.g > 2)
-
-    :param reduce_factor_: integer; value to reduce the size of the original surface to process. A value of
-    1, divide the original surface by 2 and a value of 2 reduce the surface by 4 (value
-    of 1 and 2 are acceptable, over 2 the image quality is too pixelated and blur) 
-    default value is 1 (div by 2). 
-
-    :return: void
+    :param surface_      : Pygame surface or display surface compatible (image 24-32 bit with 
+                           or without per-pixel transparency / alpha channel)
+    :param kernel_size_  : integer; Kernel size or neighborhood pixels to be included default is 2
+                           Increase the effect with kernel size > 2 (effect overall speed is 
+                           degrading quickly with large kernel size e.g > 2)
+    :param fast_         : boolean; Flag for fast calculation (default True). Improve overall speed 
+                           performance by using smaller texture sizes (see reduce_factor_ option)
+    :param reduce_factor_: integer; Int value to reduce the size of the original surface to 
+                           process. A value of 1, divide the original surface by 2 and a value of 2
+                           reduce the surface by 4 (value of 1 and 2 are acceptable, over 2 the 
+                           image quality is too pixelated and blur) default value is 1 (div by 2).
+                           This argument as no effect if flag fast_=False
+    :return:             : void
     """
 ```
 
