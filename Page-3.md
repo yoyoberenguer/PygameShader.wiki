@@ -53,11 +53,12 @@ e.g:
 
 ```python
 
-blur(object surface_) -> void
+blur(object surface_, t_=1) -> void
     """
     APPLY A GAUSSIAN BLUR EFFECT TO THE GAME DISPLAY OR TO A GIVEN TEXTURE (KERNEL 5x5)
 
     :param surface_: pygame.Surface; compatible 24 - 32 bit surfaces
+    :param t_      : integer; number of passes. must be > 0 (default is 1)
     :return: void 
 
     """
