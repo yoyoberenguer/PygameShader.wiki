@@ -56,3 +56,8 @@ will raise an error message. Please refer to pygame documentation regarding
 the lock/unlock functionalities if necessary 
 If the surface is already a BGR model then the output surface will revert to
 an RGB surface. 
+
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens.jpg)
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_BGR.jpg)
+
+  
