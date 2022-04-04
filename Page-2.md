@@ -51,3 +51,35 @@ The surface is compatible 24 - 32 bit with or without alpha layer
     
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens.jpg)
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_MEDIA_AVG8.jpg)  
+
+***
+
+```python
+
+color_reduction(surface_, color_=8):
+
+    """
+     COLOR REDUCTION SHADER
+
+    :param surface_: pygame.Surface; compatible 24 - 32 bit 
+    :param color_: integer must be > 1 default 8
+    :return: void 
+
+    """
+```
+
+Decrease the amount of colors in the display or texture.
+The method of color reduction is very simple: every color of 
+the original picture is replaced by an appropriate color from 
+the limited palette that is accessible.
+
+This mode gives a retro look to your game display 
+
+The surface is compatible 24 - 32 bit with or without alpha layer
+ 
+e.g:
+`color_reduction(surface)`
+
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens.jpg)
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_COLOR.jpg)  
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_COLOR1.jpg) 
