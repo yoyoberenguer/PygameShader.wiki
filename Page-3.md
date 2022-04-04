@@ -72,12 +72,19 @@ Gaussian kernel 5x5
 |4  16  24  16  4|
 |1  4    6   4  1|
 ```
-This method is using convolution property and process the image in two passes,
-first the horizontal convolution and last the vertical convolution
-pixels convoluted outside image edges will be set to adjacent edge value
+This method is using convolution property and process the image in two passes.
+First the horizontal convolution and vertical convolution.
+Pixels convoluted outside the image edges will be set to adjacent edge value
+
+`Argument t_ is a new feature in version 1.0.3`
     
 Compatible 24 - 32 bit with or without alpha layer
  
+e.g:
+
+`blur(surface)`
+`blur(surface, t_=4)`
+
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens.jpg)
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_BLUR.jpg) 
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_BLUR_2.jpg) 
