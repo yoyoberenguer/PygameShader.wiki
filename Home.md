@@ -71,7 +71,7 @@ e.g:
 
 ```python
 
-rgb_to_brg(object surface_):
+rgb_to_brg(object surface_) -> void:
 
     :param surface_: Pygame surface or display surface compatible (image 24-32 bit with or without 
                      per-pixel transparency / alpha channel)
@@ -108,8 +108,48 @@ e.g:
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_BRG.jpg)
 
 
-	
+***
 
+```python
+greyscale(object surface_) -> void:
+
+    :param surface_  : Pygame surface or display surface compatible (image 24-32 bit with 
+                       or without per-pixel transparency / alpha channel)
+    :return          : void
+```
+
+This shader convert your game display or surface into a grayscale 
+luminosity model. 
+The grayscale mode can be used to change completely the style of your game 
+by adding contrast between the colorfulness of your game 
+and the greyscale equivalent format.
+When an image or display just seems overwhelmed by color a greyscale
+or sepia effect can calm down the whole image
+
+It can be used for various effect: 
+
+- to strain the sadness of an action or to display a 
+sad story or special event. 
+
+- to create a scene transition using the grey scale
+and the full range of color at the beginning of chapter or level. 
+
+The argument **surface** represent a pygame surface object.
+The surface is either 24 - 32 bit with or without per-pixel transparency 
+(Per pixel alphas are different because they store a transparency value for
+every pixel). 
+**Surfaces with 8 - bit pixels are not compatible.**
+
+This function does not return any python object (void) and the surface 
+passed as an argument will be change inplace. Consequently, the surface will
+have the same attributes that the original surface/texture 
+
+e.g:
+
+`greyscale(surface)`
+
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens.jpg)
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_GRAY.jpg)
     
 	
   
