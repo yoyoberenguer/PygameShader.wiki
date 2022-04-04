@@ -18,3 +18,8 @@ Compatible 24 - 32 bit with or without alpha layer
 e.g:
 
 `invert(surface)`
+
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens.jpg)
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_INVERT.jpg)  
+
+***
