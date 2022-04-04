@@ -83,6 +83,7 @@ Compatible 24 - 32 bit with or without alpha layer
 e.g:
 
 `blur(surface)`
+
 `blur(surface, t_=4)`
 
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens.jpg)
