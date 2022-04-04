@@ -187,3 +187,50 @@ e.g:
 
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens.jpg)
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_SEPIA.jpg)
+
+
+***
+
+
+```python
+
+median(surface_, kernel_size_=2, reduce_factor_=1): -> void
+
+    """
+
+    :param surface_      : pygame.surface; Surface compatible 24-32 bit 
+
+    :param kernel_size_  : integer; size of the kernel 
+    Kernel size or neighbourhood pixels to be included default is 2.
+    Increase the effect with kernel size > 2 (effect overall speed is degrading quickly with
+    large kernel size e.g > 2)
+
+    :param reduce_factor_: integer; value to reduce the size of the original surface to process. A value of
+    1, divide the original surface by 2 and a value of 2 reduce the surface by 4 (value
+    of 1 and 2 are acceptable, over 2 the image quality is too pixelated and blur) 
+    default value is 1 (div by 2). 
+
+    :return: void
+    """
+```
+
+The median filter is a non-linear digital filtering technique, 
+often used to remove noise from an image or signal  
+
+Shader median filter compatible 24-32 bit image
+This shader cannot be used for real time display rendering as the performance 
+of the algorithm is not yet satisfactory < 50 fps. 
+The code would have to be changed and improved with C or assembly language in order to
+be used for real time rendering. 
+
+The argument `surface` represent a pygame surface object.
+The surface is either 24 - 32 bit with or without per-pixel transparency 
+(Per pixel alpha are different because they store a transparency value for
+every pixel). 
+
+`Surfaces with 8 - bit pixels are not compatible.`
+       
+
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens.jpg)
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_MEDIA_F.jpg)
+
