@@ -107,7 +107,7 @@ new surface.
 
 e.g:
 
-`shader_sobel24_inplace(surface, 64)`
+`sobel(surface, 64)`
 
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens.jpg)
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_SOBEL.jpg)  
