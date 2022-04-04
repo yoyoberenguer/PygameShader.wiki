@@ -78,8 +78,9 @@ This mode gives a retro look to your game display
 The surface is compatible 24 - 32 bit with or without alpha layer
  
 e.g:
+
 `color_reduction(surface)`
 
-![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens.jpg)
-![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_COLOR.jpg)  
-![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_COLOR1.jpg) 
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/bck.jpg)
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/bcks_COLOR.jpg)  
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/bck_COLOR1.jpg) 
