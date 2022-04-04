@@ -56,7 +56,7 @@ The surface is compatible 24 - 32 bit with or without alpha layer
 
 ```python
 
-color_reduction(surface_, color_=8):
+color_reduction(surface_, color_=8)
 
     """
      COLOR REDUCTION SHADER
