@@ -82,5 +82,5 @@ e.g:
 `color_reduction(surface)`
 
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/bck.jpg)
-![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/bcks_COLOR.jpg)  
-![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/bck_COLOR1.jpg) 
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/bck_COLOR.jpg)  
+
