@@ -130,11 +130,14 @@ sobel_fast(surface_, threshold_ = 64, factor_ = 1)
     """
 ```
 Transform the game display or a pygame surface into a sobel equivalent model
-(surface edge detection).This version is slightly fastest than shader_sobel24_inplace_c as
+(surface edge detection).
+
+This version is slightly fastest than shader_sobel24_inplace_c as
 it down-scale the array containing all the pixels and apply the sobel algorithm to a smaller
-sample. When the processing is done, the array is re-scale to its original dimensions.
-If this method is in theory faster than shader_sobel24_inplace_c, down-scaling and up-scaling
-an array does have a side effect of decreasing the overall image definition
+sample. 
+When the processing is done, the array is re-scale to its original dimensions.
+If this method is in theory faster than sobel algorithm, down-scaling and up-scaling
+an array does have some side effect, ex decreasing the overall image definition
 (jagged lines non-antialiasing)
     
 Compatible 24 - 32 bit with or without alpha layer   
