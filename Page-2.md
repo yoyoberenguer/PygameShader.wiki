@@ -56,7 +56,7 @@ The surface is compatible 24 - 32 bit with or without alpha layer
 
 ```python
 
-color_reduction(surface_, color_=8)
+color_reduction(surface_, color_=8) -> void
 
     """
      COLOR REDUCTION SHADER
@@ -84,3 +84,32 @@ e.g:
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/bck.jpg)
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/bck_COLOR.jpg)  
 
+***
+
+```python
+
+sobel(surface_, threshold_ = 64) -> void
+    """
+
+    :param surface_: pygame.Surface; compatible 24 - 32 bit 
+    :param threshold_: integer; Value for detecting the edges default 64
+    :return:
+    """
+```
+  
+Transform the game display or a pygame surface into a sobel equivalent model
+(surface edge detection).
+
+The surface is compatible 24 - 32 bit with or without alpha layer
+
+The changes are automatically applied inplace to the surface, you do not need to create a 
+new surface.  
+
+e.g:
+
+`shader_sobel24_inplace(surface, 64)`
+
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens.jpg)
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_SOBEL.jpg)  
+
+***
