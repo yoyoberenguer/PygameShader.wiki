@@ -27,6 +27,8 @@ then the overall processing time should be extremely fast due to code optimizati
 cython. Nevertheless, to keep a good frame rate, it is advised to keep the sprites below
 the screen display resolution e,g 200x200 texture size.
 
+***
+
 ```python
 
 rgb_to_bgr(object surface_) -> void:
@@ -56,6 +58,10 @@ will raise an error message. Please refer to pygame documentation regarding
 the lock/unlock functionalities if necessary 
 If the surface is already a BGR model then the output surface will revert to
 an RGB surface. 
+
+e.g:
+
+`rgb_to_bgr(surface_)`
 
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens.jpg)
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_BGR.jpg)
@@ -96,7 +102,7 @@ the lock/unlock functionalities if necessary
 	
 e.g:
   
-`shader_rgb_to_brg_inplace(surface_)`
+`rgb_to_brg(surface_)`
 
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens.jpg)
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_BRG.jpg)
