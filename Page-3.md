@@ -49,3 +49,34 @@ e.g:
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_HSL_2.jpg) 
 
 ***
+
+
+```python
+
+blur(object surface_) -> void
+    """
+    APPLY A GAUSSIAN BLUR EFFECT TO THE GAME DISPLAY OR TO A GIVEN TEXTURE (KERNEL 5x5)
+
+    :param surface_: pygame.Surface; compatible 24 - 32 bit surfaces
+    :return: void 
+
+    """
+```
+
+Gaussian kernel 5x5
+```text
+|1   4   6   4  1|
+|4  16  24  16  4|
+|6  24  36  24  6|  x 1/256
+|4  16  24  16  4|
+|1  4    6   4  1|
+```
+This method is using convolution property and process the image in two passes,
+first the horizontal convolution and last the vertical convolution
+pixels convoluted outside image edges will be set to adjacent edge value
+    
+Compatible 24 - 32 bit with or without alpha layer
+ 
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens.jpg)
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_BLUR.jpg) 
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_BLUR_2.jpg) 
