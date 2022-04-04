@@ -44,4 +44,5 @@ be used for real time rendering.
 In the state, this shader can be used for texture/surface transformation offline
 The surface is compatible 24 - 32 bit with or without alpha layer
     
-  
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens.jpg)
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_MEDIA_AVG8.jpg)  
