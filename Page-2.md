@@ -39,9 +39,9 @@ median_avg(surface_, kernel_size_=2) -> void
 SHADER MEDIAN FILTER (AVERAGE)
     
 Perform the averaging of the neighboring pixels (default kernel is 2 pixels)
-Unlike the median sort algorithm the averaging of neighbor pixels tend to decrease 
-the brightness of an image and add a blur that underline and superpose the contours. 
-This algorithm produce a effect of doubling the image (drunk effect)
+Unlike the median sort algorithm the averaging of neighborhood pixels tend to decrease 
+the brightness of an image and add a blur that underline and superpose the contours of an image. 
+This algorithm produce a effect of superposing the image (drunk effect)
 
 This shader cannot be used for real time rendering as the performance of the algorithm is not
 satisfactory. The code would have to be changed and improved with C or assembly language in order to
