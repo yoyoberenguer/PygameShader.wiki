@@ -31,7 +31,7 @@ the screen display resolution e,g 200x200 texture size.
 
 ```python
 
-rgb_to_bgr(object surface_) -> void:
+rgb_to_bgr(object surface_) -> void
 
     :param surface_    : Pygame surface or display surface compatible (image 24-32 bit with or 
                          without per-pixel transparency / alpha channel)
@@ -71,7 +71,7 @@ e.g:
 
 ```python
 
-rgb_to_brg(object surface_) -> void:
+rgb_to_brg(object surface_) -> void
 
     :param surface_: Pygame surface or display surface compatible (image 24-32 bit with or without 
                      per-pixel transparency / alpha channel)
@@ -111,7 +111,7 @@ e.g:
 ***
 
 ```python
-greyscale(object surface_) -> void:
+greyscale(object surface_) -> void
 
     :param surface_  : Pygame surface or display surface compatible (image 24-32 bit with 
                        or without per-pixel transparency / alpha channel)
@@ -154,13 +154,16 @@ e.g:
 ***
 
 ```python
-sepia(object surface_):
+
+sepia(object surface_) -> void
+
     """
 
     :param surface_  : Pygame surface or display surface compatible (image 24-32 bit with 
                        or without per-pixel transparency / alpha channel)
     :return:         : void
     """	
+
 ```
 This shader convert your game display or surface into a SEPIA 
 equivalent model. 
