@@ -151,5 +151,39 @@ e.g:
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens.jpg)
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_GRAY.jpg)
     
-	
-  
+***
+
+```python
+sepia(object surface_):
+    """
+
+    :param surface_  : Pygame surface or display surface compatible (image 24-32 bit with 
+                       or without per-pixel transparency / alpha channel)
+    :return:         : void
+    """	
+```
+This shader convert your game display or surface into a SEPIA 
+equivalent model. 
+
+Unlike the greyscale, this effect add a warm type of aspect to your 
+video game frames or textures
+
+It can be use to unravel a story or to show a scene with  
+a retro effect.
+
+The argument **surface** represent a pygame surface object.
+The surface is either 24 - 32 bit with or without per-pixel transparency 
+(Per pixel alphas are different because they store a transparency value for
+every pixel). 
+**Surfaces with 8 - bit pixels are not compatible.**
+
+This function does not return any python object (void) and the **surface** 
+passed as an argument will be change inplace. Consequently, the surface will
+have the same attributes that the original surface/texture 
+
+e.g:
+
+`sepia(surface)` 
+
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens.jpg)
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_SEPIA.jpg)
