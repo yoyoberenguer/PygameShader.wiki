@@ -120,6 +120,7 @@ C:\>python demo_wave.py
 ```python
 
 swirl(surface_, degrees)
+
     """
     SWIRL AN IMAGE (ANGLE APPROXIMATION METHOD)
 
@@ -127,11 +128,26 @@ swirl(surface_, degrees)
     :param degrees : float; angle in degrees 
     :return        : void 
     """
+
+swirl2(surface_, degrees) 
+
+    """
+ 
+    SWIRL AN IMAGE (NO APPROXIMATION)
+    :param surface_: pygame.Surface, compatible 24 - 32 bit 
+    :param degrees : float; angle in degrees 
+    :return        : void 
+    """
 ```
+`Swirl algorithm is using a pre-defined table of cos and sin for the calculation
+to improve the performances`
+
+This effect can be used for scene transition 
 
 e.g:
 
 swirl(surface, 1)
+swirl2(surface, frame)
 
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens.jpg)
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_SWIRL25.jpg) 
