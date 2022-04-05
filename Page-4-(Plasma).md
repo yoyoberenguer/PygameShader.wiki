@@ -10,7 +10,7 @@ plasma_config(
         b_=1.0/12.0,
         c_=1.0/12.0) -> void
     """
-
+    CUSTOMISABLE PLASMA EFFECT
 
     :param a_           : float; default value 1.0/255.0 control the plasma equation
     :param b_           : float; default value 1.0/12.0 control the plasma equation
@@ -22,9 +22,19 @@ plasma_config(
     :param frame        : integer; Variable that need to change over time
     :return             : void
     """
+
+plasma(surface_, frame, palette_)
+    """
+    CREATE A PLASMA EFFECT INPLACE
+    
+    :param surface_: pygame.Surface; compatible 24 - 32 bit 
+    :param frame   : float; frame number
+    :param palette_: 1d array containing colors
+    :return:
+    """
+  
 ```
 
-CREATE A BASIC PLASMA EFFECT ON THE TOP OF A PYGAME SURFACE
 
 The default values will display a plasma effect that will be 
 blend seamlessly to the given surface. 
