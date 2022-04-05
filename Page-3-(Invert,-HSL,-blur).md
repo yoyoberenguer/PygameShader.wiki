@@ -131,7 +131,7 @@ swirl(surface_, degrees)
 
 e.g:
 
-swirl(surface, frame_number / 1000.0)
+swirl(surface, 1)
 
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens.jpg)
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_SWIRL.jpg) 
