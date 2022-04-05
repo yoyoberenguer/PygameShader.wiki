@@ -39,6 +39,9 @@ Compatible 24 - 32 bit with or without alpha layer
 e.g:
 
 `plasma_config(surface, frame)`
+
 `plasma_config(IMAGE, 50, 0.5, 0.12, 0.38, 0.1)`
+
+
 
 
