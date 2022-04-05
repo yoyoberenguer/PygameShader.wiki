@@ -56,3 +56,30 @@ e.g:
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_plasma_config.jpg)  
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_plasma_config1.jpg)  
 
+
+***
+
+```python 
+
+brightness(surface_, shift_)
+
+    """
+    SHADER BRIGHTNESS
+     
+    :param surface_ : pygame.surface; 
+    :param shift_   : float must be in range [ -1.0 ... 1.0 ]
+    :return         : void
+    """
+  
+```
+
+e.g:
+
+brightness(surface, 0.2)
+
+This shader control the pygame display brightness level     
+Compatible 24 - 32 bit with or without alpha layer
+    
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens.jpg)
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_BRIGHT1.jpg)  
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_BRIGHT2.jpg)      
