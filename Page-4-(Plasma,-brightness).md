@@ -74,7 +74,7 @@ brightness(surface_, shift_)
 ```
 
 e.g:
-
+brightness(surface, -0.2)
 brightness(surface, 0.2)
 
 This shader control the pygame display brightness level     
