@@ -40,8 +40,9 @@ e.g:
 
 `plasma_config(surface, frame)`
 
-`plasma_config(IMAGE, 50, 0.5, 0.12, 0.38, 0.1)`
+`plasma_config(IMAGE, frame, 0.5, 0.12, 0.38, 0.1)`
 
-
-
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens.jpg)
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_plasma_config.jpg)  
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_plasma_config1.jpg)  
 
