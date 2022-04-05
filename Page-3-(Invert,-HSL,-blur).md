@@ -89,3 +89,51 @@ e.g:
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens.jpg)
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_BLUR.jpg) 
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_BLUR_2.jpg) 
+
+
+***
+
+
+```python
+
+wave(surface_, rad, size)
+    """
+    CREATE A WAVE EFFECT TO THE GAME DISPLAY OR TO A GIVEN SURFACE  
+    
+    :param surface_: pygame.Surface; pygame surface compatible 24 - 32 bit  
+    :param rad     : float; angle in rad to rotate over time
+    :param size    : int; Number of sub-surfaces
+    :return        : void
+    """
+```
+
+e.g:
+    
+wave(surface, 8 * math.pi/180.0 + frame_number, 5)
+
+```cmd
+C:\>python demo_wave.py 
+```
+
+***
+
+```python
+
+swirl(surface_, degrees)
+    """
+    SWIRL AN IMAGE (ANGLE APPROXIMATION METHOD)
+
+    :param surface_: pygame.Surface, compatible 24 - 32 bit 
+    :param degrees : float; angle in degrees 
+    :return        : void 
+    """
+```
+
+e.g:
+
+swirl(surface, frame_number / 1000.0)
+
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens.jpg)
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_SWIRL.jpg) 
+
+***
