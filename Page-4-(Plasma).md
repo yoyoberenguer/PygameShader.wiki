@@ -1,0 +1,44 @@
+```python
+
+plasma_config(
+        surface_,
+        frame,
+        hue_=1.0/6.0,
+        sat_=1.0/6.0,
+        value_=1.0/8.0,
+        a_=1.0/255.0,
+        b_=1.0/12.0,
+        c_=1.0/12.0) -> void
+    """
+
+
+    :param a_           : float; default value 1.0/255.0 control the plasma equation
+    :param b_           : float; default value 1.0/12.0 control the plasma equation
+    :param c_           : float; default value 1.0/12.0 control the plasma equation
+    :param value_       : float; default value 1.0/8.0 value factor
+    :param sat_         : float; default value 1.0/6.0 saturation value
+    :param hue_         : float; default value 1.0/6.0 hue value factor
+    :param surface_     : pygame.surface; compatible 24 - 32 bit
+    :param frame        : integer; Variable that need to change over time
+    :return             : void
+    """
+```
+
+CREATE A BASIC PLASMA EFFECT ON THE TOP OF A PYGAME SURFACE
+
+The default values will display a plasma effect that will be 
+blend seamlessly to the given surface. 
+
+You can modify the HSV (hue, sat, value) values in order to get
+a customized plasma effect. 
+
+The plasma shapes can also be change with the values a_, b_, c_. 
+
+Compatible 24 - 32 bit with or without alpha layer
+    
+e.g:
+
+`plasma_config(surface, frame)`
+`plasma_config(IMAGE, 50, 0.5, 0.12, 0.38, 0.1)`
+
+
