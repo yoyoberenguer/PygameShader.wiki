@@ -83,3 +83,27 @@ Compatible 24 - 32 bit with or without alpha layer
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens.jpg)
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_BRIGHT1.jpg)  
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_BRIGHT2.jpg)      
+
+
+*** 
+
+```python
+
+rgb_split_clean(object surface_, int offset_=10)
+    """
+
+    THIS SHADER CREATE AN RGB SPLIT EFFECT (SUPERPOSED CHANNEL R, G, B WITH GIVEN OFFSET)
+    The final image is trimmed of the offset to represent only the RGB channels blended all together
+
+
+    :param surface_ : pygame Surface to process (24bit format)
+    :param offset_  : integer; offset for (x, y) to add to each channels RGB 
+    :return         : void
+
+    """
+```
+
+e.g:
+
+IMAGE = rgb_split_clean(IMAGE, 8)
+
