@@ -108,4 +108,5 @@ e.g:
 IMAGE = rgb_split_clean(IMAGE, 8)
 
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens.jpg)
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_SPLIT_RGB_CLEAN1.jpg)  
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_SPLIT_RGB_CLEAN.jpg)  
