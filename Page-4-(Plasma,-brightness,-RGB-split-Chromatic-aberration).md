@@ -93,7 +93,8 @@ rgb_split_clean(object surface_, int offset_=10)
     """
 
     THIS SHADER CREATE AN RGB SPLIT EFFECT (SUPERPOSED CHANNEL R, G, B WITH GIVEN OFFSET)
-    The final image is trimmed of the offset to represent only the RGB channels blended all together
+    The final image has a different width and height since the offset value is removed to keep only 
+    the overlapping R, G, B channels 
 
 
     :param surface_ : pygame Surface to process (24bit format)
