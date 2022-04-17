@@ -29,3 +29,34 @@ cpdef inline predator_vision(
     
 ```
 
+e.g:
+
+```pythoon
+
+predator_vision(IMAGE,
+                     sobel_threshold=1,
+                     bpf_threshold=1,
+                     bloom_threshold=20,
+                     inv_colormap=True,
+                     blend=pygame.BLEND_RGBA_ADD)
+
+predator_vision(IMAGE,
+                     sobel_threshold=1,
+                     bpf_threshold=1,
+                     bloom_threshold=20,
+                     inv_colormap=True,
+                     blend=pygame.BLEND_RGBA_MIN)
+
+
+```
+
+
+
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens.jpg)
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_PREDATOR_ADD.jpg)
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_PREDATOR_INV.jpg)
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_PREDATOR_MAX.jpg)
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_PREDATOR_MIN.jpg)
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_PREDATOR_MULT.jpg)
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_PREDATOR_SUB.jpg)
+
