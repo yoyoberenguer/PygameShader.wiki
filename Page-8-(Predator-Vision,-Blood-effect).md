@@ -60,3 +60,39 @@ predator_vision(IMAGE,
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_PREDATOR_MULT.jpg)
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_PREDATOR_SUB.jpg)
 
+***
+
+## BLOOD EFFECT
+
+```python
+
+blood(object surface_, float [:, :] mask_, float perc_)
+    """
+    SHADER 2D GAME "HURT EFFECT"
+    
+    This effect is used in 2D game when the player is being hurt
+    THE MASK DETERMINE THE CONTOUR USED FOR THE BLOOD EFFECT.
+
+    :param surface_ : pygame.Surface; compatible surface 24 - 32 bit
+    :param mask_    : numpy.ndarray shape (w, h) of float values in range [0.0...1.0]
+    :param perc_    : Percentage value in range [0.0 ... 1.0] with 1.0 being 100%
+    :return         : void
+    
+    """
+```
+
+```python 
+blood_surface = pygame.image.load("../Assets/redvignette.png").convert_alpha()
+blood_surface = pygame.transform.smoothscale(blood_surface, (WIDTH, HEIGHT))
+BLOOD_MASK = numpy.asarray(pygame.surfarray.pixels_alpha(blood_surface) / 255.0, numpy.float32)
+PERCENTAGE = 0.0
+blood(image, BLOOD_MASK, PERCENTAGE)
+```
+
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens.jpg)
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_PREDATOR_ADD.jpg)
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_PREDATOR_INV.jpg)
+
+
+
+
