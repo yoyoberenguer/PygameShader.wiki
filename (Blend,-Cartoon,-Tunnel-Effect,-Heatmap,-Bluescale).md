@@ -348,3 +348,60 @@ heatmap(IMAGE, False)
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens.jpg)
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_HEATMAP.jpg)
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_HEATMAP_INV.jpg)
+
+***
+
+## BLUESCALE
+
+```python
+bluescale(object surface_)
+    """
+    MAP AN IMAGE INTO A BLUE EQUIVALENT FORMAT
+    THIS ALGORITHM IS USING THE WAVELENGTH FROM 450-495 NM TO
+    REPRESENT THE IMAGE IN BLUE SHADES
+
+    Cython cpdef function, this function can be called directly and do not require a
+    hook function.
+
+    :param surface_ : pygame.Surface to transform
+    :return         : void
+    """
+
+```
+
+e.g:
+
+```python
+```
+
+
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens.jpg)
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_BLUESCALE.jpg)
+
+
+## REDSCALE
+
+```python
+redscale(object surface_):
+    """
+    MAP AN IMAGE INTO A RED EQUIVALENT FORMAT
+    THIS ALGORITHM IS USING THE WAVELENGTH FROM 620 TO 750 NM TO
+    REPRESENT THE IMAGE IN RED SHADES
+
+    Cython cpdef function, this function can be called directly and do not require a
+    hook function.
+
+    :param surface_ : pygame.Surface to transform
+    :return         : void
+    """
+
+```
+
+e.g:
+
+```python
+```
+
+
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens.jpg)
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_REDSCALE.jpg)
