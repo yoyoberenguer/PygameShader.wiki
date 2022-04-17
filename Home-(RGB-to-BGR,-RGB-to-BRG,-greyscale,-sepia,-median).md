@@ -1,5 +1,7 @@
+## RGB TO BGR
 
 ```python
+
 
 rgb_to_bgr(object surface_) -> void
     """
@@ -40,6 +42,8 @@ e.g:
 
 
 ***
+
+## RGB TP BRG 
 
 ```python
 
@@ -84,6 +88,8 @@ e.g:
 
 
 ***
+
+## GREYSCALE 
 
 ```python
 
@@ -132,6 +138,8 @@ e.g:
     
 ***
 
+## SEPIA 
+
 ```python
 
 sepia(object surface_) -> void
@@ -173,6 +181,7 @@ e.g:
 
 ***
 
+## MEDIAN FILTER
 
 ```python
 
