@@ -160,8 +160,30 @@ brightness_bpf((surface_, shift_, 64)
 
 *** 
 
+```python
 
+saturation(object surface_, float shift_)
+    """
+    SHADER SATURATION
 
+    This shader control the saturation level of the pygame display or surface/texture
+    
+    
+    :param surface_: pygame.Surface; compatible 24 - 32 bit
+    :param shift_  : float must be in range [ -1.0 ... 1.0] 
+    :return:
+    """
+```
+
+e.g:
+
+saturation(surface, 0.2)
+
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens.jpg)
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_SAT0.jpg)  
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_SAT1.jpg)    
+
+***
 
 ```python
 
