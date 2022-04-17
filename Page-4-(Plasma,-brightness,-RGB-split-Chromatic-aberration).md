@@ -59,6 +59,9 @@ e.g:
 
 ***
 
+This shader control the pygame display brightness level     
+Compatible 24 - 32 bit with or without alpha layer
+
 ```python 
 
 brightness(surface_, shift_)
@@ -83,8 +86,6 @@ e.g:
 brightness(surface, -0.2)
 brightness(surface, 0.2)
 
-This shader control the pygame display brightness level     
-Compatible 24 - 32 bit with or without alpha layer
 
 
 ```python 
