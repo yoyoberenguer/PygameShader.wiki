@@ -121,6 +121,37 @@ e.g
    
 brightness_exclude(surface_, -0.5, (255, 0, 0))
 
+
+
+```python
+
+brightness_bpf(
+        object surface_,
+        float shift_,
+        unsigned char bpf_threshold = 64)
+    """
+    INCREASE/DECREASE SURFACE BRIGHTNESS 
+
+    bpf_threshold is an integer value in range [0..255] that 
+    determines the pixels threshold for the brightness algorithm. 
+    The sum RGB below this threshold will not be included in the process  
+    R + G + B < Threshold 
+
+
+    :param surface_: Pygame.Surface compatible 24 - 32 bit 
+
+    :param shift_: float, must be in range [-1.00 ... +1.00]
+
+    :param bpf_threshold : integer value in range [0 ... 255].
+    threshold RGB. Values R+G+B < threshold will not be included in the process
+    :return: void 
+    """
+
+e.g:
+ 
+brightness_bpf((surface_, shift_, 64)
+
+```
     
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens.jpg)
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_BRIGHT1.jpg)  
