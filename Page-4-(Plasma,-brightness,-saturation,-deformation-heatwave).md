@@ -187,6 +187,47 @@ saturation(surface, 0.2)
 
 ```python
 
+heatwave_vertical(
+        object surface_,
+        unsigned char [:, :] mask,
+        float factor_,
+        float center_,
+        float sigma_,
+        float mu_):
+    """
+
+    APPLY A GAUSSIAN TRANSFORMATION TO A SURFACE
+
+    This effect can be use for simulate air turbulence or heat flow/convection
+
+    :param surface_  : pygame.Surface; compatible 24 - 32 bit 
+    :param mask      : numpy.ndarray shape (x, y) uint8, (values 255 or 0).
+                       Apply transformation to the original array
+                       if the value @(x, y) is 255 else remain unchanged.
+    :param factor_   : Control the maximum of the gaussian equation.
+                       No transformation if factor_ equal zero
+    :param center_   : Control the center of the gaussian equation (if center_ equal zero,
+                       the Gauss equation is centered
+                       at x=0 and maximum is 0.4 with amplitude_ = 1.0)
+    :param sigma_    : float; sigma value of the gauss equation
+    :param mu_       : float; mu value of the gauss equation
+    """
+
+e.g: 
+  
+heatwave_vertical(surface_, mask, factor_, center_, sigma_, mu_)
+
+
+https://www.youtube.com/watch?v=XgLF2BWP0Rs  --> at 1 min 47 secs
+
+```
+
+
+
+
+
+```python
+
 rgb_split_clean(object surface_, int offset_=10)
     """
 
