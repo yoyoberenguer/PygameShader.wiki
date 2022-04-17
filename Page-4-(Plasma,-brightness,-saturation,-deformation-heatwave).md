@@ -1,3 +1,5 @@
+## PLASMA 
+
 ```python
 
 plasma_config(
@@ -58,6 +60,8 @@ e.g:
 
 
 ***
+
+## BRIGHTNESS 
 
 This shader control the pygame display brightness level     
 Compatible 24 - 32 bit with or without alpha layer
@@ -160,6 +164,8 @@ brightness_bpf((surface_, shift_, 64)
 
 *** 
 
+## SATURATION 
+
 ```python
 
 saturation(object surface_, float shift_)
@@ -184,6 +190,8 @@ saturation(surface, 0.2)
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_SAT0.jpg)    
 
 ***
+
+## HEATWAVE EFFECT 
 
 ```python
 
@@ -233,7 +241,7 @@ https://www.youtube.com/watch?v=XgLF2BWP0Rs  --> `at 1 min 47 secs`
 
 *** 
 
-
+## RGB SPLIT - CHROMATIC ABERRATION
 
 ```python
 
