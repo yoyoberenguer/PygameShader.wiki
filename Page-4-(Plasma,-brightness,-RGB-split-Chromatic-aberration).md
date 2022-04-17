@@ -79,13 +79,7 @@ brightness(surface, 0.2)
 
 This shader control the pygame display brightness level     
 Compatible 24 - 32 bit with or without alpha layer
-    
-![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens.jpg)
-![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_BRIGHT1.jpg)  
-![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_BRIGHT2.jpg)      
 
-
-*** 
 
 ```python 
 
@@ -106,6 +100,14 @@ brightness_exclude(
 e.g 
    
 shader_brightness24_exclude_inplace_c(pixels3d(surface_), shift_, color_)
+
+    
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens.jpg)
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_BRIGHT1.jpg)  
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_BRIGHT2.jpg)      
+
+
+*** 
 
 
 
