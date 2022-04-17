@@ -325,7 +325,7 @@ https://www.youtube.com/watch?v=XgLF2BWP0Rs#t=3m33s
 ```python
 
 
-heatmap(object surface_, bint rgb_=True):
+heatmap(object surface_, bint rgb_=True)
     """
     TRANSFORM AN IMAGE INTO A HEATMAP EQUIVALENT
 
