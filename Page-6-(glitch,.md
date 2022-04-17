@@ -30,3 +30,28 @@ horizontal_glitch(image, 0.5, 0.08, FRAME % 20)
 
 `demo`
 https://www.youtube.com/watch?v=XgLF2BWP0Rs  --> `at 1 min 50 secs`
+
+*** 
+
+## BRIGHT PASS FILTER
+
+```python
+
+bpf(object surface_, int threshold = 128)
+    """
+    
+    SHADER BRIGHT PASS FILTER (INPLACE)
+
+    Conserve only the brightest pixels in a surface
+
+    :param surface_ : pygame.Surface; compatible 24 - 32 bit 
+    :param threshold: integer; Bright pass threshold default 128
+    :return: void 
+    """
+```
+
+e.g:
+
+bpf(surface, 128)
+
+***
