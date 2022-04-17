@@ -200,6 +200,87 @@ cloud_effect(
     """
 ```
 
+e.g:
+
+```python
+WIDTH = 1024
+HEIGHT = 768
+
+SCREEN = pygame.display.set_mode((WIDTH, HEIGHT), vsync=True)
+SCREEN.convert(32, RLEACCEL)
+SCREEN.set_alpha(None)
+
+BACKGROUND = pygame.image.load("../Assets/space1.jpg")
+BACKGROUND = pygame.transform.smoothscale(BACKGROUND, (WIDTH, HEIGHT))
+image = BACKGROUND.copy()
+
+pygame.display.set_caption("Test cloud/Smoke shader")
+
+FRAME = 0
+CLOCK = pygame.time.Clock()
+GAME = True
+
+arr = numpy.array([0, 1,  # violet
+                   0, 1,  # blue
+                   0, 1,  # green
+                   2, 619,  # yellow
+                   620, 650,  # orange
+                   651, 660],  # red
+                  numpy.int)
+
+CLOUD_ARRAY = numpy.zeros((HEIGHT, WIDTH), dtype=numpy.float32)
+
+heatmap_rescale = numpy.zeros(256 * 2 * 3, numpy.uint)
+
+arr1 = create_horizontal_gradient_1d(255, (0, 0, 0), (255, 255, 255))
+arr2 = create_horizontal_gradient_1d(255, (255, 255, 255), (0, 0, 0))
+arr3 = numpy.concatenate((arr1, arr2), axis=None)
+
+i = 0
+for r in range(0, 1530, 3):
+    heatmap_rescale[i] = rgb_to_int(arr3[r], arr3[r + 1], arr3[r + 2])
+    i += 1
+
+t = time.time()
+
+while GAME:
+
+    pygame.event.pump()
+    for event in pygame.event.get():
+
+        keys = pygame.key.get_pressed()
+
+        if keys[pygame.K_ESCAPE]:
+            GAME = False
+            break
+
+    SCREEN.blit(BACKGROUND, (0, 0))
+
+    surface_ = cloud_effect(
+        WIDTH, HEIGHT, 3.970 + uniform(0.002, 0.008),
+        heatmap_rescale,
+        CLOUD_ARRAY,
+        reduce_factor_=3, cloud_intensity_=randint(60, 80),
+        smooth_=True, bloom_=True, fast_bloom_=True,
+        bpf_threshold_=80, low_=0, high_=WIDTH, brightness_=True,
+        brightness_intensity_=0.15,
+        transpose_=False, surface_=None, blur_=True)
+
+    SCREEN.blit(surface_, (0, 0), special_flags=BLEND_RGB_ADD)
+
+    pygame.display.flip()
+    CLOCK.tick()
+    FRAME += 1
+
+    pygame.display.set_caption(
+        "Test cloud_effect %s fps "
+        "(%sx%s)" % (round(CLOCK.get_fps(), 2), WIDTH, HEIGHT))
+
+    image = BACKGROUND.copy()
+    if time.time() - t > 5:
+        break
+```
+
 `demo`
 https://www.youtube.com/watch?v=XgLF2BWP0Rs#t=1m21s
 
