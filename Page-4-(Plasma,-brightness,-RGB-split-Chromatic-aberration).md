@@ -64,8 +64,13 @@ e.g:
 brightness(surface_, shift_)
 
     """
-    SHADER BRIGHTNESS
-     
+    INCREASE/DECREASE A SURFACE BRIGHTNESS
+    
+    Parameter shift_ is a float value in range [ -1.0 ... 1.0]. with +1.0 for the 
+    maximum brightness. A value of 0.0 will not perform any changes to the original 
+    surface.
+    An error message will be raised if shift_ value does not belongs to [-1.0 ... 1.0]
+
     :param surface_ : pygame.surface; 
     :param shift_   : float must be in range [ -1.0 ... 1.0 ]
     :return         : void
@@ -74,6 +79,7 @@ brightness(surface_, shift_)
 ```
 
 e.g:
+
 brightness(surface, -0.2)
 brightness(surface, 0.2)
 
@@ -89,17 +95,30 @@ brightness_exclude(
         color_=(0, 0, 0)
 )
     """
-
+    INCREASE/DECREASE A SURFACE BRIGHTNESS (OPTIONAL EXCLUDE COLOR)
+    
+    The optional setting (color_) allow you to select a color that will not 
+    be included in the processing. This can be useful if you know the background 
+    color RGB values and do not wish the background to undergo a change in brightness    
+    
+    Parameter shift_ is a float value in range [ -1.0 ... 1.0]. with +1.0 for the 
+    maximum brightness. A value of 0.0 will not perform any changes to the original 
+    surface.
+    An error message will be raised if the shift_ does not belongs to [-1.0 ... 1.0]
+   
+    Parameter color_ is a tuple of RGB colors e.g (1, 1, 1) 
+    default color_ values are (0, 0, 0)
+  
     :param surface_ : pygame.surface; 
     :param shift_   : float must be in range [ -1.0 ... 1.0 ]
-    :param color_   : tuple RGB to be excluded from the process
+    :param color_   : tuple RGB to be excluded from the process, default (0, 0, 0)
     :return         : void
     """
 ```
 
 e.g 
    
-shader_brightness24_exclude_inplace_c(pixels3d(surface_), shift_, color_)
+brightness_exclude(surface_, -0.5, (255, 0, 0))
 
     
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens.jpg)
