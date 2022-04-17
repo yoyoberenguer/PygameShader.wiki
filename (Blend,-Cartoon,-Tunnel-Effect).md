@@ -169,3 +169,88 @@ IMAGE = cartoon(
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_CARTOON_MULT.jpg)
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_CARTOON_MIN.jpg)
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_CARTOON_MAX.jpg)
+
+***
+
+## Tunnel Effect
+
+```python
+
+tunnel_modeling32(Py_ssize_t screen_width, Py_ssize_t screen_height)
+    """
+    THIS METHOD CREATE A TUNNEL MODEL
+
+    * This method must be called before rendering the tunnel in order to create
+      all the necessary buffers that will be called during the rendering of the tunnel effect.
+      tunnel_modeling32 must be call once only before the main loop of your game.
+
+    * Cython cpdef function, this function can be called directly and do not require a
+      hook function.
+
+    * The default tunnel texture is internally loaded (the texture is 256x256 pixels 24-bit)
+      check the line :
+      surface = pygame.image.load("Assets\\Graphics\\Background\\space1.jpg").convert()
+
+    * This algorithm uses a 256x256 texture but reshape it to 512x512 pixels for a
+    better effect definition
+
+    :param screen_width     : integer; Game display size (width in pixels)
+    :param screen_height    : integer; Game display size (height in pixels)
+    :return                 : return a tuple containing the following (distances, angles,
+    shades, scr_data)
+    distances is a numpy.ndarray buffer containing float values representing the distance
+    of each pixels
+    angles is a numpy.ndarray buffer containing float values representing the angle of each pixels
+    shades is a numpy.ndarray buffer containing float values representing the shade of each pixels
+    scr_data is a numpy.ndarray buffer containing uint8 values representing the BGR (not RGB)
+    values of each pixels
+
+    """
+
+tunnel_render32(
+        int t,
+        Py_ssize_t screen_width,
+        Py_ssize_t screen_height,
+        int screen_w2,
+        int screen_h2,
+        int [::1] distances,
+        int [::1] angles,
+        int [::1] shades,
+        unsigned char [::1] scr_data,
+        unsigned char [::1] dest_array)
+
+    """
+    TUNNEL EFFECT RENDERING METHOD
+
+    * Always call the method tunnel_modeling32 outside of your game main loop
+    before calling this method (from
+      the main loop)
+
+    * Return a pygame surface containing the tunnel rendering effect, the image
+    is 32 bit (with per-pixel information)
+
+    * Cython cpdef function, this function can be called directly and do not
+    require a hook function.
+
+    * The parameter t must change overtime
+
+    :param t            : integer; linear value (frame number)
+    :param screen_width : integer; Game display size (width in pixels)
+    :param screen_height: integer; Game display size (height in pixels)
+    :param screen_w2    : integer; Game display width / 2.0
+    :param screen_h2    : integer; game display height / 2.0
+    :param distances    : numpy.ndarray buffer containing float values
+    representing the distance of each pixels
+    :param angles       : numpy.ndarray buffer containing float values
+    representing the angle of each pixels
+    :param shades       : numpy.ndarray buffer containing float values
+    representing the shade of each pixels
+    :param scr_data     : numpy.ndarray buffer containing float values
+    representing the BGR values  of each pixels
+    :param dest_array   : numpy.ndarray buffer containing float values
+    representing the RGB values of each pixels
+    :return             : Return a pygame.Surface (w, h) 32 bit with per-pixel information
+    """
+
+   
+```
