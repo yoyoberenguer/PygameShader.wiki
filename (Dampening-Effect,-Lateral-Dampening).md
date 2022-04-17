@@ -136,6 +136,43 @@ lateral_dampening(int frame_, float amplitude_=50.0,
 e.g:
 
 ```python
+BACKGROUND = pygame.image.load("../Assets/background.jpg")
+BACKGROUND = pygame.transform.smoothscale(BACKGROUND, (WIDTH, HEIGHT))
+image = BACKGROUND.copy()
+pygame.display.set_caption("Test lateral_dampening")
+
+FRAME = 0
+CLOCK = pygame.time.Clock()
+GAME = True
+t = time.time()
+while GAME:
+
+    pygame.event.pump()
+    for event in pygame.event.get():
+
+        keys = pygame.key.get_pressed()
+
+        if keys[pygame.K_ESCAPE]:
+            GAME = False
+            break
+    # ZOOM IN
+    # surf, xx, yy = dampening(BACKGROUND, FRAME, WIDTH, HEIGHT, amplitude_=60,
+    #                                 duration_=100, freq_=0.8)
+    # SCREEN.blit(surf, (xx, yy))
+
+    tm = lateral_dampening(FRAME, amplitude_=10.0, duration_=10, freq_=50.0)
+    SCREEN.blit(BACKGROUND, (tm, 0), special_flags=0)
+
+    pygame.display.flip()
+    CLOCK.tick()
+    FRAME += 1
+    pygame.display.set_caption(
+        "Test lateral_dampening %s fps "
+        "(%sx%s)" % (round(CLOCK.get_fps(), 2), WIDTH, HEIGHT))
+    image = BACKGROUND.copy()
+    if time.time() - t > 5:
+        break
+
 ```
 
 `demo` 
