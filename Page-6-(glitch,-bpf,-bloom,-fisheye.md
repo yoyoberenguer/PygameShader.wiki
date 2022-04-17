@@ -95,6 +95,7 @@ e.g:
 
 bloom(surface, 64, fast_=False)
 
+# for best performances fast_=True
 bloom(surface, 64, fast_=True)
 
 ```
@@ -104,3 +105,70 @@ bloom(surface, 64, fast_=True)
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_BLOOM1.jpg) 
 
 ***
+
+## FISHEYE 
+
+```python
+
+fisheye_footprint(int w, int h)
+
+    """
+    CREATE A FISHEYE MODEL 
+
+    :param w: integer; width of the fisheye model
+    :param h: integer; height of the fisheye model
+    :return: Return a numpy.ndarray type (w, h, 2) representing the fisheye model (coordinates
+    of all surface pixels passing through the fisheye lens model)
+    """  
+```
+
+e.g:
+
+```python
+fisheye_model = fisheye_footprint(WIDTH + 1, HEIGHT + 1)
+```
+
+*** 
+
+```python
+
+fisheye(
+        object surface_, unsigned int [:, :, :] fisheye_model)
+    """
+    THIS SHADER CAN BE USE TO DISPLAY THE GAME THROUGH A LENS EFFECT
+
+    Display a fisheye effect in real time given a surface referencing the
+    pixels RGB. 
+
+    In order to accomplish a real time calculation, 
+    this algorithm is using a pre-calculated transformation stored
+    in the array fisheye_model.
+    
+    The function shader_fisheye24_footprint_c has to be called prior
+    shader_fisheye24_inplace_c in order to store the transformation values.
+
+    This shader can be applied directly to the pygame display
+
+    :param fisheye_model    : numpy.ndarray shape (width, height, 2) int32, fisheye model
+    containing the pixels
+    coordinates after the fisheye transformation
+    :return                 : void
+    
+    :param surface_      : pygame.Surface; compatible 24 - 32 bit 
+    :param fisheye_model : numpy.ndarray or cython memoryview shape (width, height, 2) int32, 
+                           fisheye model containing the pixels
+    :return: void 
+    """
+
+e.g:
+
+
+```python
+fisheye(image, fisheye_model)
+p = image.get_at((0, 0))
+image.set_colorkey(p)
+
+```
+
+
+
