@@ -1,4 +1,4 @@
-Welcome to the PygameShader wiki!
+Welcome to the PygameShader wiki `for version 1.0.3` !
 
 `All the shader's name in the wiki are valid only for version 1.0.3`
 
