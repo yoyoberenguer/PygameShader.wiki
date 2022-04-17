@@ -212,15 +212,20 @@ heatwave_vertical(
     :param sigma_    : float; sigma value of the gauss equation
     :param mu_       : float; mu value of the gauss equation
     """
-
+```
 e.g: 
-  
-heatwave_vertical(surface_, mask, factor_, center_, sigma_, mu_)
 
+```python  
+heatwave_vertical(
+                image, numpy.full((WIDTH, HEIGHT), 255, dtype=numpy.uint8),
+                b * uniform(150, 800), 0,
+                sigma_=uniform(2, 4), mu_=b * 2
+            )
+```
 
 https://www.youtube.com/watch?v=XgLF2BWP0Rs  --> at 1 min 47 secs
 
-```
+
 
 
 
