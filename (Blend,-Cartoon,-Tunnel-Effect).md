@@ -251,6 +251,62 @@ tunnel_render32(
     representing the RGB values of each pixels
     :return             : Return a pygame.Surface (w, h) 32 bit with per-pixel information
     """
-
    
 ```
+
+```python
+WIDTH = 800
+        HEIGHT = 800
+
+        BACKGROUND = pygame.image.load("../Assets/space2.jpg").convert()
+        BACKGROUND = pygame.transform.smoothscale(BACKGROUND, (WIDTH, HEIGHT))
+
+        FRAME = 0
+        CLOCK = pygame.time.Clock()
+        GAME = True
+
+        distances, angles, shades, scr_data = tunnel_modeling32(WIDTH, HEIGHT)
+        dest_array = numpy.empty((WIDTH * HEIGHT * 4), numpy.uint8)
+        t= time.time()
+        while GAME:
+
+            pygame.event.pump()
+            for event in pygame.event.get():
+
+                keys = pygame.key.get_pressed()
+
+                if keys[pygame.K_ESCAPE]:
+                    GAME = False
+                    break
+
+            SCREEN.blit(BACKGROUND, (0, 0))
+
+            surface_ = tunnel_render32(
+                FRAME * 25,
+                WIDTH,
+                HEIGHT,
+                WIDTH >> 1,
+                HEIGHT >> 1,
+                distances,
+                angles,
+                shades,
+                scr_data,
+                dest_array
+            )
+
+            SCREEN.blit(surface_, (0, 0))  # , special_flags=pygame.BLEND_RGB_MAX)
+
+            pygame.display.flip()
+            CLOCK.tick()
+            FRAME += 1
+            pygame.display.set_caption(
+                "Test tunnel %s fps "
+                "(%sx%s)" % (round(CLOCK.get_fps(), 2), WIDTH, HEIGHT))
+            if time.time() - t > 5:
+                break
+
+```
+
+`demo` 
+https://www.youtube.com/watch?v=XgLF2BWP0Rs#t=3m33s
+
