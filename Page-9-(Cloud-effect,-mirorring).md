@@ -285,3 +285,26 @@ while GAME:
 https://www.youtube.com/watch?v=XgLF2BWP0Rs#t=1m21s
 
 ***
+
+## MIRRORING 
+
+```python
+
+mirroring(object surface_):
+    """
+    SHADER MIRRORING (INPLACE)
+
+    This method create a mirror image 
+
+    :param surface_ : pygame.Surface; compatible 24 - 32 bit 
+    :return : void
+    """
+```
+
+e.g:
+
+```python
+mirroring(surface)
+```
+
+***
