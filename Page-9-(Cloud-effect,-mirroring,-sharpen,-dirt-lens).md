@@ -407,7 +407,17 @@ dirt_lens(
 e.g
 
 ```python
-dirt_lens(IMAGE, flag_=BLEND_RGB_ADD, lens_model_=lens, light_=VALUE)
+dirt_lens_image=[
+        pygame.image.load("../Assets/Bokeh__Lens_Dirt_9.jpg").convert(),
+        pygame.image.load("../Assets/Bokeh__Lens_Dirt_38.jpg").convert(),
+        pygame.image.load("../Assets/Bokeh__Lens_Dirt_46.jpg").convert(),
+        pygame.image.load("../Assets/Bokeh__Lens_Dirt_50.jpg").convert(),
+        pygame.image.load("../Assets/Bokeh__Lens_Dirt_54.jpg").convert(),
+        pygame.image.load("../Assets/Bokeh__Lens_Dirt_67.jpg").convert()
+        ]
+lens = dirt_lens_image[1]
+lens = pygame.transform.scale(lens, (WIDTH, HEIGHT))
+dirt_lens(IMAGE, flag_=BLEND_RGB_ADD, lens_model_=lens, light_=0.2)
 ```
 
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens.jpg)
