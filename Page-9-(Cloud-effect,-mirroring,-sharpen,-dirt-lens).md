@@ -346,7 +346,7 @@ cpdef inline void dirt_lens(
         object lens_model_,
         int flag_=BLEND_RGB_ADD,
         float light_ = 0.0
-):
+)
     """
     DIRT LENS EFFECT 
     
