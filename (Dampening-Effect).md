@@ -41,6 +41,61 @@ dampening(
     """
 ```
 
+e.g:
+
+```python
+
+
+WIDTH = 1024
+HEIGHT = 768
+SCREEN = pygame.display.set_mode((WIDTH, HEIGHT), vsync=True)
+SCREEN.convert(32, RLEACCEL)
+SCREEN.set_alpha(None)
+
+BACKGROUND = pygame.image.load("../Assets/background.jpg")
+BACKGROUND = pygame.transform.smoothscale(BACKGROUND, (WIDTH, HEIGHT))
+image = BACKGROUND.copy()
+pygame.display.set_caption("Test dampening")
+
+FRAME = 0
+CLOCK = pygame.time.Clock()
+GAME = True
+t = time.time()
+while GAME:
+
+    pygame.event.pump()
+    for event in pygame.event.get():
+
+        keys = pygame.key.get_pressed()
+
+        if keys[pygame.K_ESCAPE]:
+            GAME = False
+            break
+
+    surf, xx, yy = dampening(
+        BACKGROUND,
+        FRAME,
+        WIDTH,
+        HEIGHT,
+        amplitude_=15.0,
+        duration_=10,
+        freq_=25.0)
+
+    surf.convert(32, RLEACCEL)
+    SCREEN.blit(surf, (xx, yy), special_flags=0)
+
+    pygame.display.flip()
+    CLOCK.tick()
+    FRAME += 1
+
+    pygame.display.set_caption(
+        "Test dampening %s fps "
+        "(%sx%s)" % (round(CLOCK.get_fps(), 2), WIDTH, HEIGHT))
+
+    image = BACKGROUND.copy()
+    if time.time() - t > 5:
+        break
+```
 
 `demo` 
 https://www.youtube.com/watch?v=XgLF2BWP0Rs#t=0m14s
