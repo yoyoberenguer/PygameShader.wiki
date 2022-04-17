@@ -307,4 +307,7 @@ e.g:
 mirroring(surface)
 ```
 
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens.jpg)
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_MIRROR.jpg)
+
 ***
