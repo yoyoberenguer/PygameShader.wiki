@@ -85,13 +85,16 @@ blood(object surface_, float [:, :] mask_, float perc_)
 blood_surface = pygame.image.load("../Assets/redvignette.png").convert_alpha()
 blood_surface = pygame.transform.smoothscale(blood_surface, (WIDTH, HEIGHT))
 BLOOD_MASK = numpy.asarray(pygame.surfarray.pixels_alpha(blood_surface) / 255.0, numpy.float32)
-PERCENTAGE = 0.0
+PERCENTAGE = 0.2
+blood(image, BLOOD_MASK, PERCENTAGE)
+
+PERCENTAGE = 0.8
 blood(image, BLOOD_MASK, PERCENTAGE)
 ```
 
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens.jpg)
-![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_PREDATOR_ADD.jpg)
-![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_PREDATOR_INV.jpg)
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_BLOOD.jpg)
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_BLOOD1.jpg)
 
 
 
