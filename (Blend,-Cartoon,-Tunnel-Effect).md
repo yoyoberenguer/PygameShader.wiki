@@ -254,57 +254,65 @@ tunnel_render32(
    
 ```
 
+e.g:
+
 ```python
-WIDTH = 800
-        HEIGHT = 800
 
-        BACKGROUND = pygame.image.load("../Assets/space2.jpg").convert()
-        BACKGROUND = pygame.transform.smoothscale(BACKGROUND, (WIDTH, HEIGHT))
+WIDTH = 1024
+HEIGHT = 768
 
-        FRAME = 0
-        CLOCK = pygame.time.Clock()
-        GAME = True
+SCREEN = pygame.display.set_mode((WIDTH, HEIGHT), vsync=True)
+SCREEN.convert(32, RLEACCEL)
+SCREEN.set_alpha(None)
 
-        distances, angles, shades, scr_data = tunnel_modeling32(WIDTH, HEIGHT)
-        dest_array = numpy.empty((WIDTH * HEIGHT * 4), numpy.uint8)
-        t= time.time()
-        while GAME:
+BACKGROUND = pygame.image.load("../Assets/space2.jpg").convert()
+BACKGROUND = pygame.transform.smoothscale(BACKGROUND, (WIDTH, HEIGHT))
 
-            pygame.event.pump()
-            for event in pygame.event.get():
+FRAME = 0
+CLOCK = pygame.time.Clock()
+GAME = True
 
-                keys = pygame.key.get_pressed()
+distances, angles, shades, scr_data = tunnel_modeling32(WIDTH, HEIGHT)
+dest_array = numpy.empty((WIDTH * HEIGHT * 4), numpy.uint8)
+t= time.time()
+while GAME:
 
-                if keys[pygame.K_ESCAPE]:
-                    GAME = False
-                    break
+    pygame.event.pump()
+    for event in pygame.event.get():
 
-            SCREEN.blit(BACKGROUND, (0, 0))
+        keys = pygame.key.get_pressed()
 
-            surface_ = tunnel_render32(
-                FRAME * 25,
-                WIDTH,
-                HEIGHT,
-                WIDTH >> 1,
-                HEIGHT >> 1,
-                distances,
-                angles,
-                shades,
-                scr_data,
-                dest_array
-            )
+        if keys[pygame.K_ESCAPE]:
+            GAME = False
+            break
 
-            SCREEN.blit(surface_, (0, 0))  # , special_flags=pygame.BLEND_RGB_MAX)
+    SCREEN.blit(BACKGROUND, (0, 0))
 
-            pygame.display.flip()
-            CLOCK.tick()
-            FRAME += 1
-            pygame.display.set_caption(
-                "Test tunnel %s fps "
-                "(%sx%s)" % (round(CLOCK.get_fps(), 2), WIDTH, HEIGHT))
-            if time.time() - t > 5:
-                break
+    surface_ = tunnel_render32(
+        FRAME * 25,
+        WIDTH,
+        HEIGHT,
+        WIDTH >> 1,
+        HEIGHT >> 1,
+        distances,
+        angles,
+        shades,
+        scr_data,
+        dest_array
+    )
 
+    SCREEN.blit(surface_, (0, 0))  # , special_flags=pygame.BLEND_RGB_MAX)
+
+    pygame.display.flip()
+    CLOCK.tick()
+    FRAME += 1
+
+    pygame.display.set_caption(
+        "Test tunnel %s fps "
+        "(%sx%s)" % (round(CLOCK.get_fps(), 2), WIDTH, HEIGHT))
+
+    if time.time() - t > 5:
+        break
 ```
 
 `demo` 
