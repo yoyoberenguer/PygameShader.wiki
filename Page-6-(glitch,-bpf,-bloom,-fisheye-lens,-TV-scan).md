@@ -29,7 +29,7 @@ horizontal_glitch(image, 0.5, 0.08, FRAME % 20)
 ```
 
 `demo`
-https://www.youtube.com/watch?v=XgLF2BWP0Rs  --> `at 1 min 50 secs`
+https://www.youtube.com/watch?v=XgLF2BWP0Rs#t=1m51s  --> `at 1 min 51 secs`
 
 *** 
 
