@@ -87,6 +87,29 @@ Compatible 24 - 32 bit with or without alpha layer
 
 *** 
 
+```python 
+
+brightness_exclude(
+        object surface_,
+        float shift_,
+        color_=(0, 0, 0)
+)
+    """
+
+    :param surface_ : pygame.surface; 
+    :param shift_   : float must be in range [ -1.0 ... 1.0 ]
+    :param color_   : tuple RGB to be excluded from the process
+    :return         : void
+    """
+```
+
+e.g 
+   
+shader_brightness24_exclude_inplace_c(pixels3d(surface_), shift_, color_)
+
+
+
+
 ```python
 
 rgb_split_clean(object surface_, int offset_=10)
