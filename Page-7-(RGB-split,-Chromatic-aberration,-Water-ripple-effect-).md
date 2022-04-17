@@ -82,6 +82,14 @@ ripple(
 e.g:
 
 ```python
+
+WIDTH = 1024
+HEIGHT = 768
+
+SCREEN = pygame.display.set_mode((WIDTH, HEIGHT), vsync=True)
+SCREEN.convert(32, RLEACCEL)
+SCREEN.set_alpha(None)
+
 BACKGROUND = pygame.image.load("../Assets/space2.jpg").convert()
 BACKGROUND = pygame.transform.smoothscale(BACKGROUND, (WIDTH, HEIGHT))
 FRAME = 0
@@ -97,6 +105,7 @@ array_ = numpy.full((W2, H2, 3), 0, numpy.uint8)
 
 image = BACKGROUND.copy()
 t = time.time()
+
 while GAME:
 
             pygame.event.pump()
@@ -111,6 +120,7 @@ while GAME:
             SCREEN.blit(BACKGROUND, (0, 0))
 
             rnd = randint(0, 1000)
+
             if rnd > 900:
                 m = randint(1000, 10000)
                 previous[randint(0, W2 - 1), randint(0, H2 - 1)] = m
@@ -126,12 +136,17 @@ while GAME:
             pygame.display.flip()
             CLOCK.tick()
             FRAME += 1
+
             pygame.display.set_caption(
                 "Test ripple rain drop effect %s fps "
                 "(%sx%s)" % (round(CLOCK.get_fps(), 2), WIDTH, HEIGHT))
+
             image = BACKGROUND.copy()
+
             if time.time() - t > 5:
                 break
 ```
 
+`demo`
+https://www.youtube.com/watch?v=XgLF2BWP0Rs  --> `2 mins 42 secs`
 *** 
