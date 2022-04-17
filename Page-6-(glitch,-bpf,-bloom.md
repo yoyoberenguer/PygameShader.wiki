@@ -61,3 +61,46 @@ bpf(surface, 128)
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_BPF.jpg)  
  
 ***
+
+## BLOOM EFFECT
+
+```python
+
+bloom(object surface_, int threshold_, bint fast_=False)
+    """
+    
+    CREATE A BLOOM EFFECT
+
+    * Surface must be a pygame Surface 24-32 bit format
+
+    :param surface_     : pygame.Surface; Game display or texture
+    :param threshold_   : integer; Threshold value uint8 in range [0 ... 255].
+                          The threshold value is used by a bright
+                          pass filter to determine the bright pixels above the given threshold.
+                          Below 128 the bloom effect will be more
+                          noticeable and above 128 a bit less.
+    :param fast_        : bool; True | False; If True the bloom effect will be approximated
+                          and only the x16 subsurface
+                          will be processed to maximize the overall processing time, 
+                          default is False).
+    :return             : void
+    
+    """
+
+```
+
+e.g:
+
+```python
+
+bloom(surface, 64, fast_=False)
+
+bloom(surface, 64, fast_=True)
+
+```
+
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens.jpg)
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_BLOOM.jpg)  
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_BLOOM1.jpg) 
+
+***
