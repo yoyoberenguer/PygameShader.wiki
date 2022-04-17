@@ -1,6 +1,6 @@
 Welcome to the PygameShader wiki!
 
-`All the shader's name in the wiki are referencing the version 1.0.3`
+`All the shader's name in the wiki are valid only for version 1.0.3`
 
 Pygame Shaders Library
 Pygame shader project is a 2D game library written in Python and Cython containing special effects for development of multimedia applications like video games, arcade game, video and camera image processing or to customize your sprites textures/surfaces.
