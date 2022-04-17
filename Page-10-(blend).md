@@ -2,7 +2,7 @@
 ## Blend 
 
 ```python
-blend(object source_, object destination_, float percentage_):
+blend(object source_, object destination_, float percentage_)
     """
     BLEND A SOURCE TEXTURE TOWARD A DESTINATION TEXTURE 
     
