@@ -106,7 +106,7 @@ bloom(surface, 64, fast_=True)
 
 ***
 
-## FISHEYE 
+## FISHEYE LENS
 
 ```python
 
@@ -120,12 +120,6 @@ fisheye_footprint(int w, int h)
     :return: Return a numpy.ndarray type (w, h, 2) representing the fisheye model (coordinates
     of all surface pixels passing through the fisheye lens model)
     """  
-```
-
-e.g:
-
-```python
-fisheye_model = fisheye_footprint(WIDTH + 1, HEIGHT + 1)
 ```
 
 *** 
@@ -164,11 +158,41 @@ e.g:
 
 
 ```python
-fisheye(image, fisheye_model)
-p = image.get_at((0, 0))
-image.set_colorkey(p)
-
+fisheye_model = fisheye_footprint(WIDTH+1,  HEIGHT+1)
+fisheye(IMAGE, fisheye_model)
 ```
 
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens.jpg)
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_FISHEYE.jpg)  
 
+***
 
+## TV SCAN 
+
+```python
+
+tv_scan(surface_, int space=5)
+    """
+    
+    SHADER CREATING A TV SCANLINE EFFECT ON PYGAME SURFACE
+
+    The space between each scanline can by adjusted with the space value.
+    The scanline intensity/colors is lower that the original image
+
+    :param surface_     : pygame.Surface compatible 24-32 bit 
+    :param space        : integer; space between the lines
+    :return             : void
+    
+    """
+```
+
+e.g:
+
+```python
+tv_scan(IMAGE)
+tv_scan(IMAGE, 20)
+```
+
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens.jpg)
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_TVSCAN.jpg)  
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_TVSCAN1.jpg) 
