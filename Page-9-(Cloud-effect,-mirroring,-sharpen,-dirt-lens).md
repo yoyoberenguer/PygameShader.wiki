@@ -341,7 +341,7 @@ sharpen(surface)
 
 ```python
 
-cpdef inline void dirt_lens(
+dirt_lens(
         object surface_,
         object lens_model_,
         int flag_=BLEND_RGB_ADD,
