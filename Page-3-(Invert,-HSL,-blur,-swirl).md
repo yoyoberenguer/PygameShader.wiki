@@ -119,7 +119,7 @@ wave(surface, 8 * math.pi/180.0 + frame_number, 5)
 C:\>python demo_wave.py 
 ```
 `demo`
-https://www.youtube.com/watch?v=XgLF2BWP0Rs --> `at 3 min 27 secs`
+https://www.youtube.com/watch?v=XgLF2BWP0Rs#t=3m28 --> `at 3 min 28 secs`
 
 ***
 
@@ -162,6 +162,6 @@ swirl2(surface, frame)
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_SWIRL90.jpg) 
 
 `demo`
-https://www.youtube.com/watch?v=XgLF2BWP0Rs --> `at 3 min 12 secs`
+https://www.youtube.com/watch?v=XgLF2BWP0Rs#t=3m12s --> `at 3 min 12 secs`
 
 ***
