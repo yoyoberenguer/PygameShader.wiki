@@ -213,6 +213,7 @@ heatwave_vertical(
     :param mu_       : float; mu value of the gauss equation
     """
 ```
+
 e.g: 
 
 ```python  
@@ -224,11 +225,12 @@ heatwave_vertical(
 ```
 
 ## demo 
+
 https://www.youtube.com/watch?v=XgLF2BWP0Rs  --> at 1 min 47 secs
 
 
 
-
+*** 
 
 
 
