@@ -1,4 +1,6 @@
 
+## MEDIAN GREYSCALE 
+
 ```python
 
 median_grayscale(surface_, kernel_size_=2) -> void
@@ -23,6 +25,8 @@ The surface is compatible 24 - 32 bit with or without alpha layer
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_MEDIA_G8.jpg)
 
 ***
+
+## MEDIAN AVG 
 
 ```python
 
@@ -53,6 +57,8 @@ The surface is compatible 24 - 32 bit with or without alpha layer
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_MEDIA_AVG8.jpg)  
 
 ***
+
+## COLOR REDUCTION 
 
 ```python
 
@@ -86,6 +92,8 @@ e.g:
 
 ***
 
+## SOBEL 
+
 ```python
 
 sobel(surface_, threshold_ = 64) -> void
@@ -114,6 +122,7 @@ e.g:
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_SOBEL1.jpg) 
 
 ***
+## SOBEL FAST 
 
 ```python
 
