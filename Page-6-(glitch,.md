@@ -43,6 +43,7 @@ bpf(object surface_, int threshold = 128)
     SHADER BRIGHT PASS FILTER (INPLACE)
 
     Conserve only the brightest pixels in a surface
+    This algorithm is extensively used for BLOOM effect
 
     :param surface_ : pygame.Surface; compatible 24 - 32 bit 
     :param threshold: integer; Bright pass threshold default 128
