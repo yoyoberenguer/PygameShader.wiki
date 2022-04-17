@@ -52,6 +52,11 @@ bpf(object surface_, int threshold = 128)
 
 e.g:
 
+```python
 bpf(surface, 128)
+```
 
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens.jpg)
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_BPF.jpg)  
+ 
 ***
