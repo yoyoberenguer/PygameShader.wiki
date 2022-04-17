@@ -290,7 +290,7 @@ https://www.youtube.com/watch?v=XgLF2BWP0Rs#t=1m21s
 
 ```python
 
-mirroring(object surface_):
+mirroring(object surface_)
     """
     SHADER MIRRORING (INPLACE)
 
@@ -309,5 +309,105 @@ mirroring(surface)
 
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens.jpg)
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_MIRROR.jpg)
+
+***
+
+## SHARPEN 
+
+```python
+
+sharpen(object surface_)
+    """
+    
+    SHARPEN IMAGE APPLYING THE BELOW 3 X 3 KERNEL OVER EVERY PIXELS.
+
+    :param surface_ : pygame.Surface; compatible 24 - 32 bit 
+    :return         : void 
+    """
+```
+
+e.g:
+
+```python
+sharpen(surface)
+```
+
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens.jpg)
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_SHARP.jpg)
+
+***
+
+## DIRT LENS
+
+```python
+
+cpdef inline void dirt_lens(
+        object surface_,
+        object lens_model_,
+        int flag_=BLEND_RGB_ADD,
+        float light_ = 0.0
+):
+    """
+    DIRT LENS EFFECT 
+    
+    This function display a dirt lens texture on the top of your game display to 
+    simulate a camera artefact or realistic camera effect when the light from the
+    scene is oriented directly toward the camera. 
+    
+    Choose a lens texture from the Assets directory (free textures provided in Assets directory 
+    of this project). All textures are sizes 5184x3456 and would have to be re-sized to  
+    your game display and used by function `dirt_lens`. 
+    The function dirt_lens will not resize the texture for you.
+    
+    The setting light_ is a float values cap between -1.0 to 0.2 and allow you to increase the 
+    light source oriented toward the camera. Values <0.0 will decrease the lens dirt 
+    effect and values >0.0 will increase the brightness of the display and increase the 
+    amount of dirt on the camera lens (your display).
+    
+    Optionally the setting flag_ can be changed from BLEND_RGB_ADD to any other pygame optional 
+    flags value. BLEND_RGB_ADD is the default setting and allow the pixels from the dirt lens 
+    texture to be blended (added) to the display and provide the brightest and better looking 
+    effect. 
+    
+    This effect can be used for real time rendering for surfaces resolution 1024x768  
+    
+    Assets/Bokeh__Lens_Dirt_9.jpg
+    Assets/Bokeh__Lens_Dirt_38.jpg
+    Assets/Bokeh__Lens_Dirt_46.jpg
+    Assets/Bokeh__Lens_Dirt_50.jpg
+    Assets/Bokeh__Lens_Dirt_54.jpg
+    Assets/Bokeh__Lens_Dirt_67.jpg
+    
+    :param surface_   : Surface 24 - 32 bit represent the surface or the display 
+    
+    :param lens_model_: Surface The Lens model is a pygame Surface. PygameShader provide a 6 
+     different surfaces that can be used as a layer to generate a dirt lens effect on your game 
+     display. See above for the name of the free dirt lens textures. 
+     The texture has to be loaded prior calling this effect and passed as an argument. By default 
+     the textures sizes are 5184x3456 (width & height). The texture would have also to be re-scale 
+     once to the game display dimensions (e.g 1027x768) or to the size of your texture.
+     
+    :param flag_      : integer; pygame flags such as BLEND_RGB_ADD, BLEND_RGB_MAX etc. These flags 
+     will change the overall appearance of the effect blending the dirt lens
+     image with a different mathematical expression. BLEND_RGB_ADD is the 
+     default flag and blend together the dirt_lens and the game display 
+     providing a very bright aspect and vivid effect.
+    
+    :param light_     : float; Float value cap between [-1.0 ... 0.2] to increase or decrease 
+     the overall brightness of the dirt lens texture. Tis setting can be used to simulate a 
+     texture transition when sweeping the values from -1.0 toward 0.2 by a small increment.
+     Values < 0 will tend to diminish the effect and values > 0 will increase the brightness 
+     and the dirt lens effect. 
+     
+    :return: void 
+    """
+
+```
+
+e.g
+
+```python
+dirt_lens(IMAGE, flag_=BLEND_RGB_ADD, lens_model_=lens, light_=VALUE)
+```
 
 ***
