@@ -193,12 +193,12 @@ heatwave_vertical(
         float factor_,
         float center_,
         float sigma_,
-        float mu_):
+        float mu_)
     """
 
     APPLY A GAUSSIAN TRANSFORMATION TO A SURFACE
 
-    This effect can be use for simulate air turbulence or heat flow/convection
+    This effect can be use to simulate air turbulence or heat flow/convection
 
     :param surface_  : pygame.Surface; compatible 24 - 32 bit 
     :param mask      : numpy.ndarray shape (x, y) uint8, (values 255 or 0).
@@ -217,6 +217,7 @@ heatwave_vertical(
 e.g: 
 
 ```python  
+b = 0.1
 heatwave_vertical(
                 image, numpy.full((WIDTH, HEIGHT), 255, dtype=numpy.uint8),
                 b * uniform(150, 800), 0,
