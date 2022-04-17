@@ -99,3 +99,46 @@ while GAME:
 
 `demo` 
 https://www.youtube.com/watch?v=XgLF2BWP0Rs#?t=14s
+
+*** 
+
+## LATERAL DAMPENING
+
+```python
+lateral_dampening(int frame_, float amplitude_=50.0,
+                  int duration_=30, float freq_=20.0)
+    """
+    DAMPENING EFFECT
+
+    * This method return the lateral displacement (x)
+
+    e.g:
+    tm = lateral_dampening(frame, amplitude_=50.0, duration_=35, freq_=5.0)
+    SCREEN.blit(BCK, (tm, 0), special_flags=0)
+
+    Cython cpdef function, this function can be called directly and do not require a
+    hook function.
+
+    The length of the effect equal duration_ * freq_
+
+    :param frame_    : integer; Your game frame number
+    :param amplitude_: float; Represent the amplitude of the dampening effect.
+                       An amplitude of 1.0 will have no effect.Default value is 50.0
+    :param duration_ : float; This represent the duration of the effect, default value is 30
+    :param freq_     : float; change the speed of the effect default value is 20.0.
+                       A small value will decrease
+                       the overall timing of the effect while a larger value will increase the 
+                       duration of the effect.
+    :return          : Return a float corresponding to the lateral displacement (x)
+    """
+```
+
+e.g:
+
+```python
+```
+
+`demo` 
+https://www.youtube.com/watch?v=XgLF2BWP0Rs#?t=16s
+
+***
