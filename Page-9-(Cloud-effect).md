@@ -1,0 +1,206 @@
+
+## CLOUD EFFECT
+
+```python
+cloud_effect(
+        int width_,
+        int height_,
+        float factor_,
+        unsigned int [::1] palette_,
+        float [:, ::1] cloud_,
+
+        # OPTIONAL
+        unsigned short int reduce_factor_   = 2,
+        unsigned short int cloud_intensity_ = 16,
+        bint smooth_                        = True,
+        bint bloom_                         = False,
+        bint fast_bloom_                    = True,
+        unsigned char bpf_threshold_        = 128,
+        unsigned int low_                   = 0,
+        unsigned int high_                  = 0,
+        bint brightness_                    = False,
+        float brightness_intensity_         = 0.0,
+        object surface_                     = None,
+        bint transpose_                     = False,
+        bint blur_                          = True
+        )
+    """
+    GENERATE CLOUD /SMOKE ON THE GAME DISPLAY 
+    
+    * CLOUD TEXTURE SIZES 
+    
+    input width_  : integer,  
+    input height_ : integer
+    
+    width_ and height_ values define the size of the texture e.g Surface(width x height)
+
+    * CLOUD ASPECT (CONTROL OVER THE WIDTH): 
+    
+    inputs low_ : integer  
+    input high_ : integer 
+    
+    Optional arguments low_ & high_ (integer values) define the width 's limits of the cloud 
+    effect. low_ for the starting point and high_ for the ending of the effect.
+    e.g low_ = 10 and high_ = 200. The cloud effect will be contain within width = 10 and 200
+    low_ & high_ values must be in range [0 ... width_]  
+        
+    * CLOUD HEIGHT:
+    
+    input factor_ : float
+    
+    The cloud maximum height can be adjust with the variable factor_ (float value)
+    value > 3.95 will contain the effect within the display 
+    value < 3.95 will enlarge the effect over the display height  
+    Recommended value is 3.95 with reduce_factor_ = 3 otherwise adjust the value manually 
+    to contain the cloud effect within the display
+        
+    * SPEED CONSIDERATION
+    
+    input reduce_factor_ : integer
+    
+    The argument reduce_factor_ control the size of the texture to be processed 
+    e.g : a value of 2, divide by 4 the pygame surface define by the values (width_ & height_)
+    Smaller texture improve the overall performances but will slightly degrade the cloud aspect, 
+    especially if the blur and smooth option are not enabled.
+    Recommended value for reduce_factor_ is 3 (fast process)   
+    reduce_factor_ values must be an integer in range [ 0 ... 4] 
+    The reduce_factor_ value will have a significant impact on the cloud effect maximum height, 
+    adjust the argument factor_ accordingly
+
+    * CLOUD INTENSITY AT THE SOURCE
+    
+    input cloud_intensity_: integer
+    
+    Set the cloud intensity with the variable cloud_intensity_, 0 low flame,
+    32 maximum flame effect
+    Values must be an int in range [0 ... 32] 
+
+    * SMOOTHING THE EFFECT
+    
+    input smooth_: True | False
+    
+    When smooth_ is True the algorithm will use the pygame function smoothscale (bi-linear 
+    filtering) or False the final texture will be adjust with the scale function.
+    Set this variable to False if you need the best performance for the effect or if you require
+    a pixelated cloud effect. Otherwise set the variable to True for a more realistic effect. 
+   
+    * BLOOM EFFECT 
+    
+    input bloom_         : True | False
+    input fast_bloom_    : True | False
+    input bpf_threshold_ : integer
+       
+    Bloom effect produce a bright and smooth light effect to the background texture where the cloud 
+    intensity is at its maximum.
+    Use the flag fast_bloom_ for a compromise between a realistic effect and the best performances
+    The flag fast_bloom_ define a very fast bloom algo using only the smallest texture 
+    to create a bloom effect (all the intermediate textures will be bypassed). See the bloom effect 
+    project for more details.
+    When fast_bloom is False, all the sub-surfaces will be blit to the final effect and will 
+    produce a more realistic cloud effect (this will slightly degrade the overall performances). 
+    If the cloud effect is too bright, you can always adjust the bright pass filter value
+    bpf_threshold_(this will adjust the bloom intensity)
+    bpf_threshold_ value must be in range [ 0 ... 255]   
+    Below 128 the bloom effect will be more noticeable and above 128 only the brightest
+    area will be enhanced.
+
+    * LIGHT EFFECT INTENSITY
+
+    input brightness_            : True | False
+    input brightness_intensity_  : float
+
+    When the flag is set to True, the algorithm will use an external function, 
+    <shader_brightness24_exclude_inplace_c> to increase the brightness of the effect / texture
+    A custom color can be passed to the function defining the pixels to be ignored during the 
+    process (default is black color).
+    the value must be in range [-1.0 ... 1.0]. Values below zero will decrease the brightness 
+    of the cloud effect and positive values will increase the brightness of the effect (causing
+    bright white patches on the cloud texture). 
+    Values below -0.4 will cause the cloud effect to be translucent 
+    
+    
+    * OPTIONAL SURFACE
+      
+    input surface_ : pygame.Surface
+      
+    This is an optional surface that can be passed to the shader to improve the performances 
+    and to avoid a new surface to be generated every iterations. The surface size must match 
+    exactly the reduce texture dimensions otherwise an exception will be raise. 
+    see reduce_factor_ option to determine the cloud texture size that will be processed.
+    
+
+    * CLOUD ORIENTATION / DIRECTION 
+     
+    input transpose_ = True | False,
+    
+    transpose_ = True, this will transpose the final array 
+    for e.g :  
+    If the final cloud texture is (w, h) after setting the transpose flag, the final 
+    cloud texture will become (h, w). As a result the cloud effect will be transversal (starting 
+    from the right of the display to the left side). 
+    You can always transpose / flip the texture to get the right cloud orientation  
+    
+    * FINAL TOUCH
+    
+    input blur_ : True | False
+    
+    This will will blur the cloud effect for a more realistic appearance, remove all the jagged 
+    edge when and pixelated effect
+    
+    :param width_               : integer; Texture size (width) 
+    :param height_              : integer; Texture size (height)
+    :param factor_              : float; Floating value used to control the size of the cloud
+                                  effect. Value must be in range [3.95 ... 4.2]. Value > 3.95 
+                                  will contain the smoke/ cloud effect within the display. 
+                                  Values < 3.95 will enlarge the smoke effect.                              
+    :param palette_             : numpy.ndarray or cython memoryview containing the color for the 
+                                  cloud effect (buffer containing mapped RGB colors (uint values))
+    :param cloud_               : numpy.ndarray shape (w, h) containing float values 
+                                  (cloud intensity). For better performance it is advised to set the
+                                  array to the size of the texture after applying the 
+                                  reduction_factor_. For example if the reduction_factor_ is 2, 
+                                  the texture would have to be width >> 1 and height >> 1 and the 
+                                  cloud_ array should be equivalent to numpy.empty((height >> 1, 
+                                  width >> 1), float32)
+    :param reduce_factor_       : integer; unsigned short int ; Can be either 0, 1, 2, 3, 4. 
+                                  2 and 3 provide the best performance and the best looking effect.
+    :param cloud_intensity_     : integer; Determine the amount of smoke the cloud
+                                  effect will generate at the base of the effect (value must be in 
+                                  range [0 .. 260]). If you provide zero a random value between 
+                                  0 ... 260 will be assigned. If you provide 250, a random value 
+                                  between 250 and 260 will be set for the amount of smoke. 
+                                  The highest the value, the more dense the cloud effect will be
+    :param smooth_              : boolean; True use a smoothscale (bi-linear filtering) or
+                                  False -> scale algorithm jagged edges (mush faster)
+    :param bloom_               : True | False, Add a bloom effect when the flag is set to True
+                                  The bloom effect will smooth the cloud and create a dense smoke 
+                                  areas where the cloud is the brightest.  
+    :param fast_bloom_          : True | False; This set a fast algorithm for the bloom effect (the 
+                                  bloom effect will use the smallest texture)
+    :param bpf_threshold_       : integer; Bright pass filter value must be in range [ 0 ... 255]
+                                  0 produce the maximum bloom effect
+    :param low_                 : integer; must be in range [ 0 ... width_], left position of the 
+                                  cloud effect 
+    :param high_                : integer; must be in range [ 0 ... height_], right position of the
+                                  cloud effect
+    :param brightness_          : True | False; Increase the brightness of the cloud effect when 
+                                  True
+    :param brightness_intensity_: float; Set the brightness intensity of the cloud. The value must 
+                                  be in range [-1.0 ... +1.0]. Changing the value overtime will 
+                                  generate a realistic cloud effect. Negative value will generate 
+                                  translucent patch of smoke on the background image
+    :param surface_             : Pygame.Surface; Pass a surface to the shader for
+                                  better performance, otherwise a new surface will be created each 
+                                  calls.
+    :param transpose_           : boolean; Transpose the array (w, h) become (h, w).
+                                  The cloud effect will start from the left and move to the right
+    :param blur_                : boolean; Blur the cloud effect
+    :return                     : Return a pygame surface that can be blit directly to the game 
+                                  display
+    """
+```
+
+`demo`
+https://www.youtube.com/watch?v=XgLF2BWP0Rs#t=1m21s
+
+***
