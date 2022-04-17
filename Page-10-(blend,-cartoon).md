@@ -113,7 +113,56 @@ while GAME:
 
 ```
 
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens.jpg)
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_BLEND.jpg)
+
+
 `demo`  
 https://www.youtube.com/watch?v=XgLF2BWP0Rs#t=0m39s
 
 ***
+
+## CARTOON 
+
+```python
+
+cartoon(
+        object surface_,
+        int sobel_threshold_ = 128,
+        int median_kernel_   = 2,
+        color_               = 8,
+        flag_                = BLEND_RGB_ADD
+)
+    """
+    CREATE A CARTOON EFFECT FROM A GIVEN SURFACE 
+    
+    * This shader cannot be use online or real time due to the amout of 
+      transformation. You can use this shader while editing your textures 
+      befre the main loop 
+    
+    * Compatible with 24 - 32 bit image 
+    
+    :param surface_: pygame.Surface compatible 24 - 32 bit 
+    :param sobel_threshold_: integer sobel threshold
+    :param median_kernel_  : integer median kernel  
+    :param color_          : integer; color reduction value (max color)
+    :param flag_           : integer; Blend flag e.g (BLEND_RGB_ADD, BLEND_RGB_SUB, 
+                             BLEND_RGB_MULT, BLEND_RGB_MAX, BLEND_RGB_MIN  
+    :return                : Return a pygame Surface with the cartoon effect 
+    """
+
+```
+e.g
+
+```python
+IMAGE = cartoon(
+    IMAGE,
+    sobel_threshold_ = 32,
+    median_kernel_   = 4,
+    color_           = 32,
+    flag_            = BLEND_RGB_ADD)
+```
+
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens.jpg)
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_CARTOON_ADD.jpg)
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_CARTOON_SUB.jpg)
