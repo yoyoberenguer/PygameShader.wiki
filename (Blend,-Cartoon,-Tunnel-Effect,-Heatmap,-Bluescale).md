@@ -372,6 +372,7 @@ bluescale(object surface_)
 e.g:
 
 ```python
+bluescale(IMAGE)
 ```
 
 
@@ -382,7 +383,7 @@ e.g:
 ## REDSCALE
 
 ```python
-redscale(object surface_):
+redscale(object surface_)
     """
     MAP AN IMAGE INTO A RED EQUIVALENT FORMAT
     THIS ALGORITHM IS USING THE WAVELENGTH FROM 620 TO 750 NM TO
@@ -400,6 +401,7 @@ redscale(object surface_):
 e.g:
 
 ```python
+redscale(IMAGE)
 ```
 
 
