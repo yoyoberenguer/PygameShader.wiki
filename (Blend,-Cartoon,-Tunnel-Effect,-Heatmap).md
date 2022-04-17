@@ -318,3 +318,33 @@ while GAME:
 `demo` 
 https://www.youtube.com/watch?v=XgLF2BWP0Rs#t=3m33s
 
+***
+
+## HEATMAP
+
+```python
+
+
+heatmap(object surface_, bint rgb_=True):
+    """
+    TRANSFORM AN IMAGE INTO A HEATMAP EQUIVALENT
+
+    Cython cpdef function, this function can be called directly and do not require a
+    hook function.
+
+    :param surface_ : pygame.Surface
+    :param rgb_     : boolean; True transformed the image into a RGB heatmap model of False (BGR)
+    :return         : void
+    """
+```
+
+e.g:
+
+```python
+heatmap(IMAGE)
+heatmap(IMAGE, False)
+```
+
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens.jpg)
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_HEATMAP.jpg)
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_HEATMAP_INV.jpg)
