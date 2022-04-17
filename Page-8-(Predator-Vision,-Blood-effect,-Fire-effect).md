@@ -324,7 +324,97 @@ fire_effect(
 
     """
 
-
 ```
+
+e.g:
+
+```python
+
+WIDTH = 1024
+HEIGHT = 768
+
+SCREEN = pygame.display.set_mode((WIDTH, HEIGHT), vsync=True)
+SCREEN.convert(32, RLEACCEL)
+SCREEN.set_alpha(None)
+
+BACKGROUND = pygame.image.load("../Assets/background.jpg")
+BACKGROUND = pygame.transform.smoothscale(BACKGROUND, (WIDTH, HEIGHT))
+image = BACKGROUND.copy()
+
+pygame.display.set_caption("Test fire_effect")
+
+FRAME = 0
+CLOCK = pygame.time.Clock()
+GAME = True
+
+arr = numpy.array([0, 1,  # violet
+                   0, 1,  # blue
+                   0, 1,  # green
+                   2, 619,  # yellow
+                   620, 650,  # orange
+                   651, 660],  # red
+                  numpy.int)
+
+HEATMAP = [custom_map(i - 20, arr, 1.0) for i in range(380, 800)]
+heatmap_array = numpy.zeros((800 - 380, 3), uint8)
+heatmap_rescale = numpy.zeros(255, numpy.uint)
+
+i = 0
+for t in HEATMAP:
+    heatmap_array[i, 0] = t[0]
+    heatmap_array[i, 1] = t[1]
+    heatmap_array[i, 2] = t[2]
+    i += 1
+
+for r in range(0, 255):
+    s = int(r * (800.0 - 380.0) / 255)
+    heatmap_rescale[r] = rgb_to_int(heatmap_array[s][0], heatmap_array[s][1],
+                                    heatmap_array[s][2])
+
+heatmap_rescale = numpy.ascontiguousarray(heatmap_rescale[::-1])
+FIRE_ARRAY = numpy.zeros((HEIGHT, WIDTH), dtype=numpy.float32)
+
+t = time.time()
+
+while GAME:
+
+    pygame.event.pump()
+    for event in pygame.event.get():
+
+        keys = pygame.key.get_pressed()
+
+        if keys[pygame.K_ESCAPE]:
+            GAME = False
+            break
+
+    SCREEN.blit(BACKGROUND, (0, 0))
+
+    surface_ = fire_effect(
+        WIDTH, HEIGHT, 3.97 + uniform(0.002, 0.008),
+        heatmap_rescale,
+        FIRE_ARRAY, reduce_factor_=3, bloom_=True, fast_bloom_=False, bpf_threshold_=48,
+        brightness_=True, brightness_intensity_=0.095, transpose_=False, border_=False,
+        low_=0, high_=WIDTH, blur_=True).convert(
+        32, RLEACCEL)
+
+    SCREEN.blit(surface_, (0, 0), special_flags=BLEND_RGB_ADD)
+
+    pygame.display.flip()
+    CLOCK.tick()
+    FRAME += 1
+
+    pygame.display.set_caption(
+        "Test fire_effect %s fps "
+        "(%sx%s)" % (round(CLOCK.get_fps(), 2), WIDTH, HEIGHT))
+
+    image = BACKGROUND.copy()
+
+    if time.time() - t > 5:
+        break
+```
+
+
+`demo` 
+https://www.youtube.com/watch?v=XgLF2BWP0Rs#t=3m38s
 
 
