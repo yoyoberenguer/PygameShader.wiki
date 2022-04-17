@@ -1,0 +1,46 @@
+
+## DAMPENING EFFECT
+
+```cython
+dampening(
+        object surface_,
+        int frame_,
+        int display_width,
+        int display_height_,
+        float amplitude_=50.0,
+        int duration_=30,
+        float freq_=20.0)
+
+    """
+    DAMPENING EFFECT
+
+    Cython cpdef function, this function can be called directly and do not require a
+    hook function.
+
+    Compatible with image 24-32 bit
+    The length of the effect equal duration_ * freq_
+
+    e.g :
+    surf, xx, yy = dampening(BCK, frame, width, height,
+    amplitude_=100, duration_=40, freq_=15)
+    SCREEN.blit(surf, (xx, yy))
+
+    :param surface_       : pygame.Surface (compatible 24 - 32 bit)
+    :param frame_         : integer; Frame number (linear variable changing overtime)
+    :param display_width  : integer; Size of your game display (width)
+    :param display_height_: integer; size of your game display (height)
+    :param amplitude_     : float; Amplitude of the dampening effect  (default is 50)
+    :param duration_      : integer; Duration of the effect (default value is 30)
+    :param freq_          : float; change the speed of the effect default value is 20.0.
+    A small value will decrease
+    the overall timing of the effect while a larger value will increase the duration of the effect.
+    :return               : Tuple values containing the Surface and the position (x, y)
+    with x & y are the top
+     left corner of the
+    image
+    """
+```
+
+
+`demo` 
+https://www.youtube.com/watch?v=XgLF2BWP0Rs#t=0m14s
