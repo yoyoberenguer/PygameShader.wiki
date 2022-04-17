@@ -167,11 +167,11 @@ saturation(object surface_, float shift_)
     SHADER SATURATION
 
     This shader control the saturation level of the pygame display or surface/texture
-    
+    This method will raise an error message if the parameter shif_ is not in range [-1.0 ... 1.0]
     
     :param surface_: pygame.Surface; compatible 24 - 32 bit
     :param shift_  : float must be in range [ -1.0 ... 1.0] 
-    :return:
+    :return        : void
     """
 ```
 
