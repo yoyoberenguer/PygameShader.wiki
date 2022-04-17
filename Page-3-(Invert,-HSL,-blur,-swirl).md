@@ -1,3 +1,4 @@
+## INVERT 
 
 ```python
 
@@ -24,6 +25,7 @@ e.g:
 
 ***
 
+## HSL EFFECT
 
 ```python 
 
@@ -50,6 +52,7 @@ e.g:
 
 ***
 
+## BLUR 
 
 ```python
 
@@ -93,6 +96,7 @@ e.g:
 
 ***
 
+## WAVE EFFECT
 
 ```python
 
@@ -116,6 +120,8 @@ C:\>python demo_wave.py
 ```
 
 ***
+
+## SWIRL EFFECT 
 
 ```python
 
