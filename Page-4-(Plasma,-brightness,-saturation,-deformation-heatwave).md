@@ -240,31 +240,4 @@ https://www.youtube.com/watch?v=XgLF2BWP0Rs  --> `at 1 min 47 secs`
 
 
 *** 
-
-## RGB SPLIT - CHROMATIC ABERRATION
-
-```python
-
-rgb_split_clean(object surface_, int offset_=10)
-    """
-
-    THIS SHADER CREATE AN RGB SPLIT EFFECT (SUPERPOSED CHANNEL R, G, B WITH GIVEN OFFSET)
-    The final image has a different width and height since the offset value is removed to keep only 
-    the overlapping R, G, B channels 
-    Setting the Offset_ to zero will have no effect to the original image.
-
-
-    :param surface_ : pygame Surface to process (24bit format)
-    :param offset_  : integer; offset for (x, y) to add to each channels RGB 
-    :return         : void
-
-    """
-```
-
-e.g:
-
-IMAGE = rgb_split_clean(IMAGE, 8)
-
-![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens.jpg)
-![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_SPLIT_RGB_CLEAN1.jpg)  
-![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens_SPLIT_RGB_CLEAN.jpg)  
+ 
