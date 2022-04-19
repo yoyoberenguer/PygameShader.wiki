@@ -89,6 +89,7 @@ e.g:
 
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/bck.jpg)
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/bck_COLOR.jpg)  
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/bck_COLOR1.jpg)  
 
 ***
 
