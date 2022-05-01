@@ -113,10 +113,14 @@ spectrum(int width, int height, float gamma=1.0)
     blit 
 
     """
+```
 
 e.g
 
 ```python
 spectrum(width, height, gamma)
 ```
+
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/SPECTRUM.png)
+
 
