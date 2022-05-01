@@ -87,6 +87,7 @@ create_horizontal_gradient_1d(
     :return           : numpy.ndarray 2D array shape (w, 3) of type uint8 (unsigned char) 
      containing all the pixels 
     """
+```
 
 ```python
 asarray(rgb_gradient)
