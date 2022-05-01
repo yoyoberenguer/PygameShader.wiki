@@ -133,7 +133,7 @@ spectrum(width, height, gamma)
 @cython.wraparound(False)
 @cython.nonecheck(False)
 @cython.cdivision(True)
-cpdef inline void convert_27colors(object surface_):
+cpdef inline void convert_27colors(object surface_)
 
     """
     THIS ALGORITHM CONVERT AN IMAGE USING 27 COLORS ONLY
@@ -148,3 +148,47 @@ e.g:
 ```python
     convert_27colors_c(array_)
 ```
+
+
+## BILATERAL FILTER
+
+```python
+bilateral(object image, float sigma_s, float sigma_i)
+    """
+    A bilateral filter is a non-linear, edge-preserving, and noise-reducing
+    smoothing filter for images. It replaces the intensity of each pixel with a
+    weighted average of intensity values from nearby pixels. This weight can be
+    based on a Gaussian distribution.
+
+    Here, the normalization factor and the range weight are new terms added to 
+    the previous equation. sigma_s  denotes the spatial extent of the kernel, i.e. 
+    the size of the neighborhood, and sigma_r  denotes the minimum amplitude of an edge.
+    It ensures that only those pixels with intensity values similar to that of the
+    central pixel are considered for blurring, while sharp intensity changes are maintained.
+    The smaller the value of sigma_i ( or sigma_r), the sharper the edge. As sigma_r  tends to 
+    infinity, the equation tends to a Gaussian blur.
+       
+    e.g:
+    
+    bilateral(surface, sigma_s = 16, sigma_i = 18)
+    
+    :param image: Surface, Pygame Surface format 24-32 bit format (alpha channel will be ignored)
+    
+    :param sigma_s: float sigma_s : Spatial extent of the kernel, size of the 
+    considered neighborhood
+    
+    :param sigma_i: float sigma_i (also call sigma_r) range kernel, minimum amplitude of an edge.
+    
+    :return: return a filtered Surface
+    """
+
+```
+
+e.g:
+
+```python
+bilateral(surface, sigma_s = 16, sigma_i = 18)
+```
+
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/cat.png)
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/cat_BILATERAL.png)
