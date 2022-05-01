@@ -73,16 +73,11 @@ palette_change(IMAGE, PICO_8_CUSTOM)
 
 ```python
 
-
-@cython.boundscheck(False)
-@cython.wraparound(False)
-@cython.nonecheck(False)
-@cython.cdivision(True)
-cpdef create_horizontal_gradient_1d(
+create_horizontal_gradient_1d(
         int value,
         tuple start_color=(255, 0, 0),
         tuple end_color=(0, 255, 0)
-):
+)
     """
     CREATE AN ARRAY FILLED WITH A GRADIENT COLOR  
     
@@ -92,35 +87,18 @@ cpdef create_horizontal_gradient_1d(
     :return           : numpy.ndarray 2D array shape (w, 3) of type uint8 (unsigned char) 
      containing all the pixels 
     """
-    cdef:
-        float [:] diff_ =  \
-            numpy.array(end_color, dtype=float32) - \
-            numpy.array(start_color, dtype=float32)
-        float [::1] row = numpy.arange(value, dtype=float32) / (value - 1.0)
-        unsigned char [:, ::1] rgb_gradient = empty((value, 3), dtype=uint8)
-        float [3] start = numpy.array(start_color, dtype=float32)
-        int i=0
 
-    with nogil:
-        for i in prange(value, schedule=SCHEDULE, num_threads=THREAD_NUMBER):
-               rgb_gradient[i, 0] = <unsigned char>(start[0] + row[i] * diff_[0])
-               rgb_gradient[i, 1] = <unsigned char>(start[1] + row[i] * diff_[1])
-               rgb_gradient[i, 2] = <unsigned char>(start[2] + row[i] * diff_[2])
-
-    return asarray(rgb_gradient)
+```python
+asarray(rgb_gradient)
+```
 
 
-
-@cython.boundscheck(False)
-@cython.wraparound(False)
-@cython.nonecheck(False)
-@cython.cdivision(True)
-cpdef object horizontal_grad3d(
+horizontal_grad3d(
         int width,
         int height,
         tuple start_color=(255, 0, 0),
         tuple end_color=(0, 255, 0)
-):
+)
     """
     CREATE A GRADIENT FROM TWO COLORS
 
@@ -131,22 +109,9 @@ cpdef object horizontal_grad3d(
     :return           : Surface; pygame.Surface format 24 bit 
     size width x height converted for fast blit
     """
-    cdef:
-        float [:] diff_ =  \
-            numpy.array(end_color, dtype=float32) - \
-            numpy.array(start_color, dtype=float32)
-        float [::1] row = numpy.arange(width, dtype=float32) / (width - 1.0)
-        unsigned char [:, :, ::1] rgb_gradient = empty((width, height, 3), dtype=uint8)
-        float [3] start = numpy.array(start_color, dtype=float32)
-        int i=0, j=0
 
-    with nogil:
-        for i in prange(width, schedule='static', num_threads=THREAD_NUMBER):
-            for j in range(height):
-               rgb_gradient[i, j, 0] = <unsigned char>(start[0] + row[i] * diff_[0])
-               rgb_gradient[i, j, 1] = <unsigned char>(start[1] + row[i] * diff_[1])
-               rgb_gradient[i, j, 2] = <unsigned char>(start[2] + row[i] * diff_[2])
+```
 
-    return make_surface(asarray(rgb_gradient)).convert()
-
+```python
+make_surface(asarray(rgb_gradient)).convert()
 ```
