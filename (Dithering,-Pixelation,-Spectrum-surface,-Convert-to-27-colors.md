@@ -124,3 +124,27 @@ spectrum(width, height, gamma)
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/SPECTRUM.png)
 
 
+## CONVERT TO 27 COLORS
+
+```python
+
+
+@cython.boundscheck(False)
+@cython.wraparound(False)
+@cython.nonecheck(False)
+@cython.cdivision(True)
+cpdef inline void convert_27colors(object surface_):
+
+    """
+    THIS ALGORITHM CONVERT AN IMAGE USING 27 COLORS ONLY
+
+    :param surface_: numpy.ndarray; containing the pixels RGB. Array shape (w, h, 3)  
+    :return: void 
+    """
+```
+
+e.g:
+
+```python
+    convert_27colors_c(array_)
+```
