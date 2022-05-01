@@ -88,3 +88,35 @@ pixelation(surface)
 
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/cat.png)
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/cat_PIXELATE.jpg)
+
+
+## SPECTRUM SURFACE
+
+```python
+
+spectrum(int width, int height, float gamma=1.0)
+    """
+    CREATE A PYGAME SURFACE DISPLAYING THE LIGHT SPECTRUM 380-750 nm
+
+    Color   Wavelength(nm) Frequency(THz)
+    Red     620-750        484-400
+    Orange  590-620        508-484
+    Yellow  570-590        526-508
+    Green   495-570        606-526
+    Blue    450-495        668-606
+    Violet  380-450        789-668
+
+    :param width: integer; width of the image
+    :param height: integer; height of the image
+    :param gamma: float; gamma value 
+    :return: Return a pygame surface 24-bit (width, height) converted for fast 
+    blit 
+
+    """
+
+e.g
+
+```python
+spectrum(width, height, gamma)
+```
+
