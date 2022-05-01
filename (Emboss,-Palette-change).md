@@ -29,7 +29,7 @@ emboss(surface)
 ```python
 palette_change(
         object surface_,
-        object palette_):
+        object palette_)
     """
     CHANGE AN IMAGE BY CHANGING THE COLOR PALETTE 
     
@@ -54,8 +54,10 @@ e.g:
 from PygameShader.Palette import LIST_PALETTES
 print(LIST_PALETTES.keys())
 
+palette_change(IMAGE, PICO_8_CUSTOM)
 ```
-![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Parrot.png)
+------------------------------------------------------- IMAGE ---------------------------------------------------| PALETTE
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Parrot.png)                 | ORIGINAL
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/parrot_AMSTRAD_CPC.png)     | CPC
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/parrot_APPLE_II.png)        | APPLE
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/parrot_CGA_MODE4_HIGH.png)  | CGA
