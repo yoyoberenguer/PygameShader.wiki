@@ -4,11 +4,7 @@
 
 ```python
 
-@cython.boundscheck(False)
-@cython.wraparound(False)
-@cython.nonecheck(False)
-@cython.cdivision(True)
-cpdef object emboss(object surface_, unsigned int flag=0)
+emboss(object surface_, unsigned int flag=0)
     """
     EMBOSS A PYGAME SURFACE 
     
@@ -26,3 +22,41 @@ emboss(surface)
 
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/cat.png)
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/cat_EMBOSS.jpg)  
+
+
+## PALETTE CHANGE
+
+```python
+palette_change(
+        object surface_,
+        object palette_):
+    """
+    CHANGE AN IMAGE BY CHANGING THE COLOR PALETTE 
+    
+    LIST_PALETTES contains all the palettes available
+    in the project.
+    
+    e.g: 
+    from PygameShader.Palette import LIST_PALETTES
+    print(LIST_PALETTES.keys())
+    
+    :param surface_: pygame.Surface; 
+    :param palette_: numpy.ndarray containing all the RGB color values 
+    :return: void
+    """
+
+```
+
+e.g:
+
+`List all the available palettes`
+```python
+from PygameShader.Palette import LIST_PALETTES
+print(LIST_PALETTES.keys())
+
+```
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Parrot.png)
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/parrot_AMSTRAD_CPC.png)  
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/parrot_APPLE_II.png)  
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/parrot_APPLE_II.png)  
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/parrot_APPLE_II.png)  
