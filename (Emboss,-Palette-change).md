@@ -56,12 +56,13 @@ print(LIST_PALETTES.keys())
 
 palette_change(IMAGE, PICO_8_CUSTOM)
 ```
-------------------------------------------------------- IMAGE ---------------------------------------------------| PALETTE
-![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Parrot.png)                 | ORIGINAL
-![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/parrot_AMSTRAD_CPC.png)     | CPC
-![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/parrot_APPLE_II.png)        | APPLE
-![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/parrot_CGA_MODE4_HIGH.png)  | CGA
-![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/parrot_COMMODORE_64.png)    | COMMODORE 64
-![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/parrot_PICO_8_CUSTOM.png)   | PICO 8 
-![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/parrot_TO7.png)             | TO7 
-![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/parrot_ZX_SPECTRUM.png)     | ZX SPECTRUM
+|                                           IMAGE                                                                  | PALETTE          |
+| -----------------------------------------------------------------------------------------------------------------|------------------|
+| ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Parrot.png)                 | ORIGINAL         |
+| ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/parrot_AMSTRAD_CPC.png)     | CPC              |
+| ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/parrot_APPLE_II.png)        | APPLE            |
+| ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/parrot_CGA_MODE4_HIGH.png)  | CGA              |
+| ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/parrot_COMMODORE_64.png)    | COMMODORE 64     |
+| ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/parrot_PICO_8_CUSTOM.png)   | PICO 8           |
+| ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/parrot_TO7.png)             | TO7              |
+| ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/parrot_ZX_SPECTRUM.png)     | ZX SPECTRUM      |
