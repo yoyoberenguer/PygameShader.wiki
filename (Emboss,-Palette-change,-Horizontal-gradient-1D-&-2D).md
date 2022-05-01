@@ -88,9 +88,6 @@ create_horizontal_gradient_1d(
     """
 ```
 
-```python
-asarray(rgb_gradient)
-```
 
 ```python
 horizontal_grad3d(
@@ -109,9 +106,5 @@ horizontal_grad3d(
     :return           : Surface; pygame.Surface format 24 bit 
     size width x height converted for fast blit
     """
-
 ```
 
-```python
-make_surface(asarray(rgb_gradient)).convert()
-```
