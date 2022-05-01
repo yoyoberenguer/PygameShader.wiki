@@ -72,7 +72,6 @@ palette_change(IMAGE, PICO_8_CUSTOM)
 ## HORIZONTAL GRADIENT
 
 ```python
-
 create_horizontal_gradient_1d(
         int value,
         tuple start_color=(255, 0, 0),
@@ -93,7 +92,7 @@ create_horizontal_gradient_1d(
 asarray(rgb_gradient)
 ```
 
-
+```python
 horizontal_grad3d(
         int width,
         int height,
