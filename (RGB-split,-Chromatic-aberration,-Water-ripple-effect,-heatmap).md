@@ -2,6 +2,44 @@
 ## RGB SPLIT & CHROMATIC ABBERATION
 
 ```python
+chromatic(
+        surface_,
+        unsigned int delta_x,
+        unsigned int delta_y,
+        float zoom=0.9999,
+        float fx=0.02
+):
+    """
+    CHROMATIC ABERRATION 
+    
+    Create a chromatic aberration with an amplitude proportional to the 
+    distance from the centre of the effect
+    
+    :param surface_ : pygame.Surface
+    :param delta_x  : int; chromatic centre effect coordinate X, must be in range [0 ... w]
+    :param delta_y  : int; chromatic centre effect coordinate Y, must be in range [0 ... h]
+    :param zoom     : float; zoom factor 0.9999 (no zoom, full image), < 1.0 zoom-in. Must 
+        be in range [0.0 ... 0.9999] 
+    :param fx       : channel rgb layer offset default 0.02. Must be in range [0.0 ... 0.2]
+    :return         : a chromatic aberration effect
+    """
+```
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/cpu_chromatic0.png)
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/cpu_chromatic.png)  
+
+example : 
+
+```python 
+# Offset between layers 0.02
+IMAGE = chromatic(IMAGE, 400, 300, 0.9999, fx=0.02)
+
+```
+
+
+*** 
+
+
+```python
 
 rgb_split(object surface_, int offset_=10)
     """
