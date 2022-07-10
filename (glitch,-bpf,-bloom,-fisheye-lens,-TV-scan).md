@@ -106,6 +106,72 @@ bloom(surface, 64, fast_=True)
 
 ***
 
+## BLOOM FOR ANIMATIONS
+
+```python
+
+shader_bloom_fast1(
+        object surface_,
+        unsigned short int smooth_ = 3,
+        unsigned int threshold_ = 0,
+        unsigned short int flag_ = BLEND_RGB_ADD,
+        bint saturation_ = False
+)
+    """
+    BLOOM EFFECT (SIMPLIFY VERSION) 
+    
+    This version is compatible with moving object in the display.
+    
+    The other bloom versions cause the halo of light to be offset from moving 
+    objects due to the re-scaling (down sampling) of the sub-surfaces and the loss 
+    of accuracy.
+    
+    The quantity of bloom can be adjust with the bright pass filter threshold
+     (variable threshold_). The variable can help you to choose what level of 
+     light can trigger a bloom effect. 
+    The lowest the value the brightest the effect. 
+    
+    The smooth factor will help to spread the light homogeneously around the objects. 
+    A large number of smooth will cast the bloom over the entire scene and diminished 
+    the overall bloom effect, while a small value will pixelate the halo around objects 
+    but will generate the brightest effect on objects. 
+    When smooth is below 3, the halo appear to be slightly pixelated. 
+    
+    You can use the saturation to generate saturated colors within the light 
+    effect.
+    The flag can be used to create different special effect with the light within the 
+    pygame display. The default value is pygame.BLEND_RGB_ADD and allow to blend 
+    the bloom to the display. 
+    Nevertheless you can also use any of the other flags such as BLEND_RGB_MAX, BLEND_RGB_SUB etc 
+    
+    This effect is applied inplace
+    
+    :param surface_    : pygame.Surface; compatible 32-24 bit containing RGB pixel values 
+    :param smooth_     : integer; Smooth the hallow default 3 (gaussian kernel)
+    :param threshold_  : integer; BPF threshold default 20
+    :param flag_       : integer; pygame flag to use (default is BLEND_RGB_ADD)
+    :param saturation_ : bool; True | False include saturation effect to the halo  
+    :return            : void 
+    """
+    
+   
+
+```
+
+e.g:
+
+```python
+shader_bloom_fast(SCREEN, smooth_=5, threshold_=0, flag_=pygame.BLEND_RGB_ADD, saturation_=False)
+
+```
+
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/bloom_object0.png)
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/bloom_object1.png)  
+
+***
+
+
+
 ## FISHEYE LENS
 
 ```python
