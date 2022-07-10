@@ -8,7 +8,7 @@ chromatic(
         unsigned int delta_y,
         float zoom=0.9999,
         float fx=0.02
-):
+)
     """
     CHROMATIC ABERRATION 
     
