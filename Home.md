@@ -22,7 +22,7 @@ time the resolution has changed.
 grid, block = block_grid(screen.get_width(), screen.get_height())
 ```
 
-Check the demo folder for a complete example of GPU shader calls
+Check the demo folder for a complete example of running GPU shaders
 
 Example of GPU shader call:
 
