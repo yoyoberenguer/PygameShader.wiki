@@ -41,7 +41,7 @@ pygame.display.flip()
 Here the list of all the GPU shaders `version 1.0.7`:
 
 PS - Some of the shader(s) will be removed in the next version if the performances 
-are not improved.
+are not improved compared to the CPU version.
 ```
 invert_gpu(surface_)
 invert_inplace_cupy(cpu_array_)
