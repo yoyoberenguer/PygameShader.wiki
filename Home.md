@@ -4,7 +4,7 @@ Welcome to the PygameShader wiki !
 Regading the GPU shaders
 
 You can fetch some information regarding the `GPU capability` and the 
-correct sizes for `block` and `grid` given a specific screen resolution 
+correct values for `block` and `grid` (given a specific screen resolution)
 
 
 ```python
