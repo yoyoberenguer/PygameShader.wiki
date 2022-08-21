@@ -16,14 +16,14 @@ zoom(surface_, unsigned int delta_x, unsigned int delta_y, float zx=0.9999)
     """
 
 e.g:
+```
 
 ```python
 IMAGE = zoom(IMAGE, 400, 300, zx=0.5)
-
 ```
+
 
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/zoom0.png)
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/zoom1.png)
 
-
-***
+---
