@@ -38,7 +38,7 @@ screen.blit(zoom_effect , (0, 0))
 pygame.display.flip()
 ```
 
-Here the list of all the GPU shaders `version 1.0.7`:
+Here the list of all the GPU shaders:
 
 PS - Some of the shader(s) will be removed in the next version if the performances 
 are not improved compared to the CPU version.
