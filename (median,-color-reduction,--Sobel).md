@@ -36,7 +36,7 @@ color_reduction(surface_, color_=8) -> void
      COLOR REDUCTION SHADER
 
     :param surface_: pygame.Surface; compatible 24 - 32 bit 
-    :param color_: integer must be > 1 default 8
+    :param color_: integer must be >= 1 default 8
     :return: void 
 
     """
