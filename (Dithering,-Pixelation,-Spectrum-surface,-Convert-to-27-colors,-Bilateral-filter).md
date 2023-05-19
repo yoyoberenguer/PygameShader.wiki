@@ -27,7 +27,7 @@ dithering(object surface_, int factor_=2)
 e.g:
 
 ```python
-dithering(surface_)
+surf = dithering(surface_)
 ```
 
 
