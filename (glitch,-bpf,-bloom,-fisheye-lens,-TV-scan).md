@@ -162,7 +162,7 @@ shader_bloom_fast1(
 e.g:
 
 ```python
-shader_bloom_fast(SCREEN, smooth_=5, threshold_=0, flag_=pygame.BLEND_RGB_ADD, saturation_=False)
+shader_bloom_fast1(SCREEN, smooth_=5, threshold_=0, flag_=pygame.BLEND_RGB_ADD, saturation_=False)
 
 ```
 
