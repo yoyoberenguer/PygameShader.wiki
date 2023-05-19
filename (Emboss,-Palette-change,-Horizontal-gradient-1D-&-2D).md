@@ -10,14 +10,14 @@ emboss(object surface_, unsigned int flag=0)
     
     :param surface_: pygame.Surface; compatible 24-32 bit
     :param flag    : integer; special pygame flag such as BLEND_RGB_ADD, BLEND_RGB_MULT etc
-    :return        : void
+    :return        : pygame.Surface; Emboss effect 
     """
 ```
 
 e.g:
 
 ```python
-emboss(surface)
+surf = emboss(surface)
 ```
 
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/cat.png)
