@@ -137,8 +137,8 @@ cartoon(
     CREATE A CARTOON EFFECT FROM A GIVEN SURFACE 
     
     * This shader cannot be use online or real time due to the amout of 
-      transformation. You can use this shader while editing your textures 
-      befre the main loop 
+      transformations. You can use this shader while editing your textures 
+      before the main loop 
     
     * Compatible with 24 - 32 bit image 
     
