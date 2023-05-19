@@ -122,14 +122,14 @@ shader_bloom_fast1(
     
     This version is compatible with moving object in the display.
     
-    The other bloom versions cause the halo of light to be offset from moving 
-    objects due to the re-scaling (down sampling) of the sub-surfaces and the loss 
-    of accuracy.
+    The other bloom versions cause the bloom effect to be offset from each moving 
+    object(s) in the scene due to the texture re-scaling (down sampling algorithm) 
+    of each sub-surfaces. This version is designed to work with any moving objects within 
+    the display without giving any offset.
     
     The quantity of bloom can be adjust with the bright pass filter threshold
-     (variable threshold_). The variable can help you to choose what level of 
-     light can trigger a bloom effect. 
-    The lowest the value the brightest the effect. 
+     (variable threshold_). The variable threshold control the bloom effect intensity
+    a low value e.g threshold_=0 will provide the highest bloom effect. 
     
     The smooth factor will help to spread the light homogeneously around the objects. 
     A large number of smooth will cast the bloom over the entire scene and diminished 
@@ -137,17 +137,18 @@ shader_bloom_fast1(
     but will generate the brightest effect on objects. 
     When smooth is below 3, the halo appear to be slightly pixelated. 
     
-    You can use the saturation to generate saturated colors within the light 
-    effect.
-    The flag can be used to create different special effect with the light within the 
-    pygame display. The default value is pygame.BLEND_RGB_ADD and allow to blend 
-    the bloom to the display. 
-    Nevertheless you can also use any of the other flags such as BLEND_RGB_MAX, BLEND_RGB_SUB etc 
+    You can use the saturation to generate saturated colors within the bloom effect. The saturation
+    effect improve the display color and provide a very aesthetic and vivid coloration 
     
-    This effect is applied inplace
+    The flag can be used to create different special effects.
+    The default value is pygame.BLEND_RGB_ADD and allow to blend the bloom with the display. 
+    You can also use any of the other pygame flags such as BLEND_RGB_MAX, BLEND_RGB_SUB etc to 
+    change the effect overall aspect.
+    
+    The bloom effect is applied inplace. 
     
     :param surface_    : pygame.Surface; compatible 32-24 bit containing RGB pixel values 
-    :param smooth_     : integer; Smooth the hallow default 3 (gaussian kernel)
+    :param smooth_     : integer; Smooth the hallow default 3 (Gaussian kernel)
     :param threshold_  : integer; BPF threshold default 20
     :param flag_       : integer; pygame flag to use (default is BLEND_RGB_ADD)
     :param saturation_ : bool; True | False include saturation effect to the halo  
