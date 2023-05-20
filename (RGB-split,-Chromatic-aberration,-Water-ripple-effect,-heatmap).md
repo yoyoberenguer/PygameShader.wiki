@@ -79,7 +79,7 @@ rgb_split_clean(object surface_, int offset_=10)
 
     :param surface_ : pygame Surface to process (24bit format)
     :param offset_  : integer; offset for (x, y) to add to each channels RGB
-    :return         : void
+    :return         : pygame.Surface
 
     """
 ```
