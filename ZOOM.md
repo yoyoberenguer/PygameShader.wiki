@@ -28,8 +28,6 @@ IMAGE = zoom(IMAGE, 400, 300, zx=0.5)
 
 ---
 
-
-
 ## RGB TO YIQ 
 
 ```python
@@ -49,11 +47,6 @@ RGB_TO_YIQ_Q0_inplace(object surface_)
     """
 ```
 
-e.g:
-```python
-RGB_TO_YIQ_Q0_inplace(IMAGE)
-```
-
 
 ```python
 RGB_TO_YIQ_I0_inplace(object surface_)
@@ -67,9 +60,6 @@ RGB_TO_YIQ_I0_inplace(object surface_)
 ```
 
 
-```python
-RGB_TO_YIQ_I0_inplace(IMAGE)
-```
 
 
 ```python
@@ -84,8 +74,11 @@ RGB_TO_YIQ_Y0_inplace(object surface_)
 ```
 
 
+e.g:
 ```python
+RGB_TO_YIQ_Q0_inplace(IMAGE)
 RGB_TO_YIQ_Y0_inplace(IMAGE)
+RGB_TO_YIQ_I0_inplace(IMAGE)
 ```
 
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/capture.png)
