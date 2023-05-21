@@ -58,7 +58,7 @@ palette_change(IMAGE, PICO_8_CUSTOM)
 ```
 |                                           IMAGE                                                                  | PALETTE          |
 | -----------------------------------------------------------------------------------------------------------------|------------------|
-| ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Parrot.png)                 | ORIGINAL         |
+| ORIGINAL ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Parrot.png)                 | ORIGINAL         |
 | ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/parrot_AMSTRAD_CPC.png)     | CPC              |
 | ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/parrot_APPLE_II.png)        | APPLE            |
 | ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/parrot_CGA_MODE4_HIGH.png)  | CGA              |
