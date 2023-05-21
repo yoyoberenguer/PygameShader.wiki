@@ -35,7 +35,7 @@ IMAGE = zoom(IMAGE, 400, 300, zx=0.5)
 ```python
 
 RGB_TO_YIQ_Q0_inplace(object surface_)
-   """
+    """
     CONVERT IMAGE INTO YIQ MODEL (REPRESENT IN-PHASE VALUE)
     Final YIQ model without the quadrature value Q = 0
     
@@ -50,12 +50,11 @@ RGB_TO_YIQ_Q0_inplace(object surface_)
 ```
 
 e.g:
-```
-
 ```python
 RGB_TO_YIQ_Q0_inplace(IMAGE)
 ```python
 
+```python
 RGB_TO_YIQ_I0_inplace(object surface_)
    """
     CONVERT IMAGE INTO YIQ MODEL
@@ -70,7 +69,7 @@ RGB_TO_YIQ_I0_inplace(object surface_)
 RGB_TO_YIQ_I0_inplace(IMAGE)
 ```
 
-
+```python
 RGB_TO_YIQ_Y0_inplace(object surface_)
     """
     CONVERT IMAGE INTO YIQ MODEL
