@@ -52,7 +52,8 @@ RGB_TO_YIQ_Q0_inplace(object surface_)
 e.g:
 ```python
 RGB_TO_YIQ_Q0_inplace(IMAGE)
-```python
+```
+
 
 ```python
 RGB_TO_YIQ_I0_inplace(object surface_)
@@ -65,9 +66,11 @@ RGB_TO_YIQ_I0_inplace(object surface_)
     """
 ```
 
+
 ```python
 RGB_TO_YIQ_I0_inplace(IMAGE)
 ```
+
 
 ```python
 RGB_TO_YIQ_Y0_inplace(object surface_)
@@ -79,6 +82,7 @@ RGB_TO_YIQ_Y0_inplace(object surface_)
     :return: void
     """
 ```
+
 
 ```python
 RGB_TO_YIQ_Y0_inplace(IMAGE)
