@@ -42,6 +42,8 @@ RGB_TO_YIQ_Q0_inplace(object surface_)
     I stands for in-phase, while Q stands for quadrature, referring to the components 
     used in quadrature amplitude modulation. 
 
+    New in version 1.0.9
+
     :param surface_: pygame.Surface; 
     :return: void
     """
@@ -53,6 +55,8 @@ RGB_TO_YIQ_I0_inplace(object surface_)
    """
     CONVERT IMAGE INTO YIQ MODEL
     Final YIQ model without the in phase value I = 0
+
+    New in version 1.0.9
 
     :param surface_: pygame.Surface; 
     :return: void
@@ -67,6 +71,8 @@ RGB_TO_YIQ_Y0_inplace(object surface_)
     """
     CONVERT IMAGE INTO YIQ MODEL
     Final YIQ model without the luma value Y = 0
+
+    New in version 1.0.9
 
     :param surface_: pygame.Surface; 
     :return: void
