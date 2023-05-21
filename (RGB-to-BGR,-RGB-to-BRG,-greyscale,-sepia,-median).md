@@ -138,6 +138,43 @@ e.g:
     
 ***
 
+
+
+## LUMA GREYSCALE
+
+```python
+
+Luma_GreyScale(object surface_) -> void
+
+    """
+    CONVERT IMAGE INTO GREYSCALE USING YIQ (LUMA INFORMATION)
+    
+    New in version 1.0.9
+
+    :param surface_: pygame.Surface; 
+    :return: void
+    """
+```
+The argument **surface** represent a pygame surface object.
+The surface is either 24 - 32 bit with or without per-pixel transparency 
+(Per pixel alphas are different because they store a transparency value for
+every pixel). 
+**Surfaces with 8 - bit pixels are not compatible.**
+
+This function does not return any python object (void) and the surface 
+passed as an argument will be change inplace. Consequently, the surface will
+have the same attributes that the original surface/texture 
+
+e.g:
+
+`Luma_GreyScale(surface)`
+
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Aliens.jpg)
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/AliensLuma.png)
+    
+***
+
+
 ## SEPIA 
 
 ```python
