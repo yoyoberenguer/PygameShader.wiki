@@ -27,3 +27,66 @@ IMAGE = zoom(IMAGE, 400, 300, zx=0.5)
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/zoom1.png)
 
 ---
+
+
+
+## RGB TO YIQ 
+
+```python
+
+RGB_TO_YIQ_Q0_inplace(object surface_)
+   """
+    CONVERT IMAGE INTO YIQ MODEL (REPRESENT IN-PHASE VALUE)
+    Final YIQ model without the quadrature value Q = 0
+    
+    In YIQ the Y component represents the luma information, 
+    I and Q represent the chrominance information. 
+    I stands for in-phase, while Q stands for quadrature, referring to the components 
+    used in quadrature amplitude modulation. 
+
+    :param surface_: pygame.Surface; 
+    :return: void
+    """
+```
+
+e.g:
+```
+
+```python
+RGB_TO_YIQ_Q0_inplace(IMAGE)
+```python
+
+RGB_TO_YIQ_I0_inplace(object surface_)
+   """
+    CONVERT IMAGE INTO YIQ MODEL
+    Final YIQ model without the in phase value I = 0
+
+    :param surface_: pygame.Surface; 
+    :return: void
+    """
+```
+
+```python
+RGB_TO_YIQ_I0_inplace(IMAGE)
+```
+
+
+RGB_TO_YIQ_Y0_inplace(object surface_)
+    """
+    CONVERT IMAGE INTO YIQ MODEL
+    Final YIQ model without the luma value Y = 0
+
+    :param surface_: pygame.Surface; 
+    :return: void
+    """
+```
+
+```python
+RGB_TO_YIQ_Y0_inplace(IMAGE)
+```
+
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/capture.png)
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/captureQ0.png)
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/captureY0.png)
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/captureI0.png)
+---
