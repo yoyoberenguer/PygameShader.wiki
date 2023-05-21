@@ -67,7 +67,7 @@ palette_change(IMAGE, PICO_8_CUSTOM)
 | ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/parrot_TO7.png)             | TO7              |
 | ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/parrot_ZX_SPECTRUM.png)     | ZX SPECTRUM      |
 | ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/parrot_AAP64.png)           | AAP64            |
-| ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/parrot_AAPSLENDOR128.png)   | AAPSLENDOR128    |
+| ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/parrot_AAPSPLENDOR128.png)  | AAPSLENDOR128    |
 | ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/parrot_APOLLO.png)          | APOLLO           |
 | ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/parrot_FAMICUBE.png)        | FAMICUBE         |
 | ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/parrot_FUNKYFUTURE.png)     | FUNKYFUTURE      |
