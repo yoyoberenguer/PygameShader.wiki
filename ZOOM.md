@@ -81,7 +81,7 @@ RGB_TO_YIQ_Y0_inplace(IMAGE)
 RGB_TO_YIQ_I0_inplace(IMAGE)
 ```
 
-![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Capture.png)
+![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/Capture.jpg)
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/CaptureQ0.png)
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/CaptureY0.png)
 ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/CaptureI0.png)
