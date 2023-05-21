@@ -66,16 +66,17 @@ palette_change(IMAGE, PICO_8_CUSTOM)
 | ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/parrot_PICO_8_CUSTOM.png)   | PICO 8           |
 | ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/parrot_TO7.png)             | TO7              |
 | ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/parrot_ZX_SPECTRUM.png)     | ZX SPECTRUM      |
-| ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/parrot_AAP64.png)           | AAP64            |
-| ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/parrot_AAPSPLENDOR128.png)  | AAPSLENDOR128    |
-| ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/parrot_APOLLO.png)          | APOLLO           |
-| ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/parrot_FAMICUBE.png)        | FAMICUBE         |
-| ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/parrot_FUNKYFUTURE.png)     | FUNKYFUTURE      |
-| ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/parrot_IRIDESCENTCRYSTAL.png) | IRIDESCENTCRYSTAL |
-| ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/parrot_LOSPEC500.png)       | LOSPEC500        |
-| ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/parrot_SILVER.png)          | SILVER           |
-| ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/parrot_TWILIOQUEST76.png)   | TWILIOQUEST76    |
-| ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/parrot_VINIK24.png)         | VINIK24          |
+| ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/image_1.png)                | ORIGINAL         |
+| ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/image_1_AAP64.png)           | AAP64            |
+| ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/image_1_AAPSPLENDOR128.png)  | AAPSLENDOR128    |
+| ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/image_1_APOLLO.png)          | APOLLO           |
+| ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/image_1_FAMICUBE.png)        | FAMICUBE         |
+| ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/image_1_FUNKYFUTURE.png)     | FUNKYFUTURE      |
+| ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/image_1_IRIDESCENTCRYSTAL.png) | IRIDESCENTCRYSTAL |
+| ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/image_1_LOSPEC500.png)       | LOSPEC500        |
+| ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/image_1_SILVER.png)          | SILVER           |
+| ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/image_1_TWILIOQUEST76.png)   | TWILIOQUEST76    |
+| ![alt text](https://github.com/yoyoberenguer/PygameShader/blob/main/PygameShader/doc/image_1_VINIK24.png)         | VINIK24          |
 
 
 ## HORIZONTAL GRADIENT
